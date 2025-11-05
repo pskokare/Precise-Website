@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #2c5aa0;
+  --brand-light: #4a90e2;
+}
+
+html, body, #root { height: 100%; }
+body { @apply text-gray-800 antialiased; }
+
+.bg-animation {
+  position: fixed; inset: 0; z-index: -1; opacity: .05;
+  background: linear-gradient(45deg, #667eea, #764ba2, #f093fb, #4facfe);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.particle { position: fixed; width: 4px; height: 4px; background: rgba(74,144,226,.3); border-radius: 9999px; pointer-events:none; z-index:-1; }
+
+.section-title { @apply text-4xl md:text-5xl font-bold text-brand mb-4 inline-block; }
+
+/* Utility for card reveal */
+.reveal { opacity: 0; transform: translateY(40px); transition: all .6s; }
+.reveal.revealed { opacity: 1; transform: translateY(0); }
