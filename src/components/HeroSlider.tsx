@@ -5,19 +5,22 @@ const slides = [
     title: 'A proud team of experienced engineers with an innovative approach.',
     text: 'Precise Tools has a qualified team of engineers and professionals ready to take on new industry challenges.',
     cta: { label: 'KNOW MORE', href: '#about' },
-    img: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80',
+    local: '/images/hero1.jpg',
+    fallback: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1000&q=80',
   },
   {
     title: 'Your partner in manufacturing of foundry tooling, dies and fixtures.',
     text: 'Precise Tools has consistently embraced innovation to provide reliable services to a wide range of industries.',
-    cta: { label: 'KNOW MORE', href: '#products' },
-    img: 'https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=800&q=80',
+    cta: { label: 'KNOW MORE', href: '#business' },
+    local: '/images/hero2.jpg',
+    fallback: 'https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=1000&q=80',
   },
   {
     title: 'Precise, reliable and agile tooling solutions.',
     text: 'For over the past decades, Precise Tools has been able to provide reliable tooling solutions with state-of-art technology.',
-    cta: { label: 'KNOW MORE', href: '#solutions' },
-    img: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&q=80',
+    cta: { label: 'KNOW MORE', href: '#our-solutions' },
+    local: '/images/hero3.jpg',
+    fallback: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=1000&q=80',
   },
 ]
 
@@ -41,7 +44,12 @@ export default function HeroSlider() {
               <a href={s.cta.href} className="inline-block px-8 py-3 rounded-full font-bold text-brand bg-white shadow-[0_10px_30px_rgba(0,0,0,0.3)] hover:-translate-y-1 transition">{s.cta.label}</a>
             </div>
             <div className="pt-12">
-              <img src={s.img} alt="slide" className="max-w-[550px] max-h-[500px] object-contain drop-shadow-2xl animate-float" />
+              <img
+                src={s.local}
+                onError={(e)=>{ e.currentTarget.src = s.fallback }}
+                alt="slide"
+                className="max-w-[550px] max-h-[500px] object-contain drop-shadow-2xl animate-float"
+              />
             </div>
           </div>
         </div>

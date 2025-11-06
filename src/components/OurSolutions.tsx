@@ -53,7 +53,8 @@ const solutions = [
     id: 'quality-testing',
     title: 'Quality & Testing',
     icon: '✓',
-    image: 'https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=600&q=80',
+        image: '/images/qualitytesting.webp',
+    fallback: 'https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=600&q=80',
     description: 'Rigorous quality control and testing procedures to ensure every product meets or exceeds industry standards.',
     details: [
       'ISO 9001:2008 certified processes',
@@ -69,7 +70,8 @@ const solutions = [
     id: 'technical-support',
     title: 'Technical Support & After-Sales',
     icon: '🛠️',
-    image: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=80',
+    image: '/images/support.jpg',
+    fallback: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=80',
     description: 'Dedicated technical support and after-sales service to ensure optimal performance and longevity of our products.',
     details: [
       '24/7 technical assistance',

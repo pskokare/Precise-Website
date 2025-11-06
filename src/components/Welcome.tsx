@@ -14,6 +14,8 @@ export default function Welcome() {
 
   return (
     <div ref={ref}>
+      {/* Invisible anchors for About dropdown */}
+      <div id="company-profile" className="scroll-mt-24" />
       <h2 className="section-title">WELCOME TO PRECISE TOOLS</h2>
       <div className="grid md:grid-cols-2 gap-12 mt-10 items-center">
         <div>
@@ -25,7 +27,7 @@ export default function Welcome() {
         </div>
         <div className="relative">
           <div className="absolute -top-5 -right-5 w-full h-full rounded-xl bg-gradient-to-br from-brand-light to-brand opacity-10 -z-10"/>
-          <img className="rounded-xl shadow-2xl transition hover:rotate-2 hover:scale-[1.03]" src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=800&q=80" alt="Factory Workshop"/>
+          <img className="rounded-xl shadow-2xl transition hover:rotate-2 hover:scale-[1.03]" src="/images/hero3.jpg" alt="Factory Workshop"/>
         </div>
       </div>
     </div>

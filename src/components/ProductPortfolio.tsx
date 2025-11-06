@@ -5,7 +5,8 @@ const products = [
     id: 'foundry-tooling',
     title: 'Foundry Tooling',
     icon: '🏭',
-    image: 'https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=600&q=80',
+    image: '/images/metalcasting.jpg',
+    fallback: 'https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=600&q=80',
     description: 'High-precision foundry patterns and tooling solutions for metal casting industries.',
     features: [
       'Pattern making with CAD/CAM technology',
@@ -19,7 +20,8 @@ const products = [
     id: 'dies-making',
     title: 'Dies Making',
     icon: '⚙️',
-    image: 'https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=600&q=80',
+    image: '/images/diesmaking.jpg',
+    fallback: 'https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=600&q=80',
     description: 'Custom die design and manufacturing for various industrial applications.',
     features: [
       'Progressive dies',
@@ -33,7 +35,8 @@ const products = [
     id: 'jigs-fixtures',
     title: 'Jigs & Fixtures Manufacturing',
     icon: '🔧',
-    image: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=80',
+    image: '/images/jigs.jpg',
+    fallback: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=80',
     description: 'Precision jigs and fixtures for assembly, welding, and machining operations.',
     features: [
       'Assembly fixtures',
@@ -61,7 +64,8 @@ const products = [
     id: 'rubber-moulds',
     title: 'Rubber Moulds Manufacturing',
     icon: '🔲',
-    image: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&q=80',
+     image: '/images/rubber.jpg',
+    fallback: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&q=80',
     description: 'Specialized rubber mould design and manufacturing for various industries.',
     features: [
       'Compression moulds',
@@ -116,6 +120,7 @@ export default function ProductPortfolio() {
                   <div className="relative bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-xl">
                     <img 
                       src={product.image} 
+                      onError={(e)=>{ const anyProd: any = product; if(anyProd && anyProd.fallback) e.currentTarget.src = anyProd.fallback }}
                       alt={product.title}
                       className="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-500"
                       loading="lazy"
