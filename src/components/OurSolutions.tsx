@@ -87,27 +87,27 @@ const solutions = [
 
 export default function OurSolutions() {
   return (
-    <div className="py-24 bg-white dark:bg-slate-900">
+    <div className="py-10 bg-white dark:bg-slate-900">
       <div className="max-w-7xl mx-auto px-4 md:px-8">
         <h2 className="section-title">Our Solutions</h2>
-        <p className="text-lg text-gray-600 dark:text-slate-300 mt-4 mb-16 max-w-3xl">
+        <p className="text-lg text-gray-600 dark:text-slate-300 mt-3 mb-8 max-w-3xl">
           Precise Tools delivers comprehensive manufacturing solutions backed by decades of experience, 
           cutting-edge technology, and unwavering commitment to quality and customer satisfaction.
         </p>
 
-        <div className="space-y-12">
+        <div className="space-y-8">
           {solutions.map((solution) => (
             <div 
               key={solution.id}
               id={solution.id}
               className="scroll-mt-24 bg-gradient-to-br from-slate-50 to-white dark:from-slate-800 dark:to-slate-900 rounded-2xl shadow-xl overflow-hidden border border-slate-200 dark:border-slate-700"
             >
-              <div className="grid md:grid-cols-3 gap-8">
+              <div className="grid md:grid-cols-3 gap-6">
                 <div className="md:col-span-1 relative overflow-hidden">
                   <img 
                     src={solution.image} 
                     alt={solution.title}
-                    className="w-full h-full object-cover min-h-[300px] md:min-h-full"
+                    className="w-full h-full object-cover min-h-[300px] md:min-h-full border border-slate-200 dark:border-slate-700 rounded-xl bg-white"
                     loading="lazy"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-brand/90 via-brand/50 to-transparent flex flex-col justify-end p-8">
@@ -115,7 +115,7 @@ export default function OurSolutions() {
                       <div className="w-16 h-16 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center text-3xl shadow-lg">
                         {solution.icon}
                       </div>
-                      <h3 className="text-2xl font-bold text-white">{solution.title}</h3>
+                      <h3 className="text-2xl font-bold text-white hover-underline">{solution.title}</h3>
                     </div>
                     <p className="text-white/90 leading-relaxed">
                       {solution.description}
@@ -123,8 +123,8 @@ export default function OurSolutions() {
                   </div>
                 </div>
 
-                <div className="md:col-span-2 grid md:grid-cols-2 gap-6 p-8 md:p-12">
-                  <div className="bg-white dark:bg-slate-800 rounded-xl p-6 shadow-md">
+                <div className="md:col-span-2 grid md:grid-cols-2 gap-5 p-6 md:p-8">
+                  <div className="bg-white dark:bg-slate-800 rounded-xl p-5 shadow-md">
                     <h4 className="font-semibold text-brand mb-4 flex items-center gap-2">
                       <span className="text-brand-light">●</span>
                       Services Offered
@@ -139,7 +139,7 @@ export default function OurSolutions() {
                     </ul>
                   </div>
 
-                  <div className="bg-gradient-to-br from-brand/5 to-brand-light/5 dark:from-brand/10 dark:to-brand-light/10 rounded-xl p-6 border-2 border-brand/20">
+                  <div className="bg-gradient-to-br from-brand/5 to-brand-light/5 dark:from-brand/10 dark:to-brand-light/10 rounded-xl p-5 border-2 border-brand/20">
                     <h4 className="font-semibold text-brand mb-4 flex items-center gap-2">
                       <span className="text-brand-light">★</span>
                       Key Benefits

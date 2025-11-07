@@ -1,36 +1,52 @@
 import React from 'react'
+import { Facebook, Instagram, Linkedin } from 'lucide-react'
 
 export default function Footer(){
   return (
-    <footer id="contact" className="relative overflow-hidden bg-gradient-to-br from-slate-900 to-slate-800 text-white py-16">
-      <div className="max-w-7xl mx-auto px-4 md:px-8 grid md:grid-cols-3 gap-12 relative z-10">
-        <div>
-          <h3 className="text-brand-light text-xl font-semibold mb-6 relative pb-3 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-12 after:h-0.5 after:bg-gradient-to-r after:from-brand-light after:to-transparent">Quick Links</h3>
-          <ul className="space-y-3 text-slate-300">
-            <li><a className="hover:text-brand-light transition" href="#about">About Us</a></li>
-            <li><a className="hover:text-brand-light transition" href="#innovation">Innovation</a></li>
-            <li><a className="hover:text-brand-light transition" href="#clients">Clients</a></li>
-            <li><a className="hover:text-brand-light transition" href="#contact">Contact Us</a></li>
-          </ul>
+    <footer id="contact" className="relative overflow-hidden bg-slate-800 text-slate-200 mt-8 py-10">
+      <div className="max-w-7xl mx-auto px-4 md:px-8 relative z-10">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
+          {/* Left: Logo + About */}
+          <div>
+            <div className="flex items-center gap-4 mb-4">
+              <img
+                src="/images/preciselogo.jpg"
+                alt="Precise Logo"
+                className="h-20 md:h-24 w-auto object-contain bg-white p-2 rounded-lg shadow-md"
+                loading="lazy"
+              />
+            </div>
+            <p className="text-slate-300 leading-relaxed mt-6">
+              Precise is a trusted partner for tooling, dies, fixtures, and foundry solutions. We combine
+              engineering expertise with modern manufacturing to deliver reliable, high‑quality outcomes.
+            </p>
+            <p className="text-slate-300 leading-relaxed mt-2">
+              Our agile approach, quality focus, and on-time delivery help customers turn ideas into robust
+              industrial products.
+            </p>
+          </div>
+
+          {/* Right: Contact Details */}
+          <div>
+            <h3 className="text-slate-100 text-lg font-semibold mb-4">Contact</h3>
+            <div className="space-y-3 text-slate-300">
+              <p className="flex items-center gap-2"><span>📧</span><a href="mailto:precisetoolsdevp@gmail.com" className="hover:text-teal-400">precisetoolsdevp@gmail.com</a></p>
+              <p className="flex items-start gap-2"><span>🏭</span><span><strong className="text-slate-100">WORKS:</strong><br/>S.No.20/2/1, Near MSEB Power House, Padali, Satarroad, Tal-Koregaon, Dist-Satara, 415010</span></p>
+              <p className="flex items-start gap-2"><span>🏢</span><span><strong className="text-slate-100">REG.OFFICE:</strong><br/>S.No.4A/15B/4C, Vastuplaza, F B-304, Pirwadi, Satara-415002</span></p>
+            </div>
+          </div>
         </div>
-        <div>
-          <h3 className="text-brand-light text-xl font-semibold mb-6 relative pb-3 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-12 after:h-0.5 after:bg-gradient-to-r after:from-brand-light after:to-transparent">Business Areas</h3>
-          <ul className="space-y-3 text-slate-300">
-            <li>Dies Making</li>
-            <li>Jig & Fixtures Manufacturing</li>
-            <li>Foundry Tooling</li>
-            <li>Prototyping</li>
-            <li>Rubber Moulds Manufacturing</li>
-          </ul>
+
+        <div className="mt-6 flex items-center justify-center gap-4 text-slate-300">
+          <a href="#" aria-label="Facebook" className="p-2.5 rounded-full bg-white border border-slate-200 hover:shadow-[0_0_14px_rgba(24,119,242,0.25)] transition-all"><Facebook size={18} className="text-[#1877F2]" /></a>
+          <a href="#" aria-label="Instagram" className="p-2.5 rounded-full bg-white border border-slate-200 hover:shadow-[0_0_14px_rgba(228,64,95,0.25)] transition-all"><Instagram size={18} className="text-[#E4405F]" /></a>
+          <a href="#" aria-label="LinkedIn" className="p-2.5 rounded-full bg-white border border-slate-200 hover:shadow-[0_0_14px_rgba(10,102,194,0.25)] transition-all"><Linkedin size={18} className="text-[#0A66C2]" /></a>
         </div>
-        <div>
-          <h3 className="text-brand-light text-xl font-semibold mb-6 relative pb-3 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-12 after:h-0.5 after:bg-gradient-to-r after:from-brand-light after:to-transparent">Contact Us</h3>
-          <p className="text-slate-300 mb-3">📧 precisetoolsdevp@gmail.com</p>
-          <p className="text-slate-300 mb-3">🏭 <strong>WORKS:</strong> S.No.20/2/1, Near MSEB Power House, Padali, Satarroad, Tal-Koregaon, Dist-Satara, 415010</p>
-          <p className="text-slate-300">🏢 <strong>REG.OFFICE:</strong> S.No.4A/15B/4C, Vastuplaza, F B-304, Pirwadi, Satara-415002</p>
+
+        <div className="text-center text-slate-400 border-t border-slate-700 mt-8 pt-4">
+          © 2025 Precise. All Rights Reserved.
         </div>
       </div>
-      <div className="text-center text-slate-400 border-t border-white/10 mt-10 pt-8">© 2025 Precise Tools. All Rights Reserved.</div>
     </footer>
   )
 }

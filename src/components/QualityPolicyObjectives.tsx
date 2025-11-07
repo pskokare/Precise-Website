@@ -1,74 +1,156 @@
 import React from 'react'
-import { ShieldCheck, Clock, Headphones, Lightbulb, User, MessageSquare } from 'lucide-react'
+import { ShieldCheck, Clock, Headphones, Lightbulb, User, MessageSquare, Target, Award, Star } from 'lucide-react'
 
 export default function QualityPolicyObjectives(){
   return (
-    <div className="max-w-7xl mx-auto px-4 md:px-8 py-16">
-      <div className="text-sm text-slate-500 dark:text-slate-400 mb-6">About Us  &gt;  Quality Policy & Objectives</div>
-      <h2 className="section-title">Quality Policy</h2>
-
-      <div className="prose dark:prose-invert max-w-none mt-6">
-        <p>
-          Alpha Dies & Pattern (I) Pvt. Ltd. operates in industry sectors which are dynamic and demand stringent quality requirements. Over the recent years while keeping our focus on quality we have attempted to raise the bar of the quality standard that can be achieved. We believe that Quality is our duty and one of the most fundamental.
-        </p>
-      </div>
-
-      <div className="mt-10 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 bg-gradient-to-br from-slate-50 to-white dark:from-slate-800 dark:to-slate-900">
-        <h3 className="text-xl font-semibold mb-2 text-brand">Quality vision 2020</h3>
-        <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
-          We aspire to be the most trusted and preferred partner to leading product developers over India and support them with our expertise in foundry toolings and dies. Defence and farm equipment will be a focus-sector and we look forward to serving India in these foundational areas. Alpha will also navigate around the globe in search of markets which give an opportunity to work on international projects to bring attention of customers to the superior indian product quality.
-        </p>
-      </div>
-
-      <h3 className="text-2xl font-bold mt-12 mb-6">Customer Centric Objectives</h3>
-
-      <div className="grid md:grid-cols-3 gap-6">
-        {/* ALPHADEPEND */}
-        <div className="rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-6 shadow-sm">
-          <div className="flex items-center gap-3 mb-3">
-            <div className="w-10 h-10 rounded-lg bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-300 grid place-items-center">
-              <Clock size={20} />
-            </div>
-            <h4 className="text-lg font-semibold">ALPHADEPEND</h4>
-          </div>
-          <p className="text-slate-700 dark:text-slate-300 mb-4">On time delivery. Reliability. Always.</p>
-          <ul className="space-y-2 text-slate-700 dark:text-slate-300">
-            <li className="flex items-start gap-2"><ShieldCheck className="mt-0.5" size={16}/> Delivery Commitment</li>
-            <li className="flex items-start gap-2"><Headphones className="mt-0.5" size={16}/> Technical Support</li>
-            <li className="flex items-start gap-2"><Lightbulb className="mt-0.5" size={16}/> Innovative Approach</li>
-          </ul>
+    <div className="py-16 md:py-20 bg-gradient-to-br from-slate-100 via-blue-100/40 to-emerald-100/30 dark:from-slate-800 dark:via-blue-900/20 dark:to-emerald-900/20">
+      <div className="max-w-6xl mx-auto px-4 md:px-8">
+        {/* Enhanced Breadcrumb */}
+        <div className="flex items-center gap-2 text-sm mb-8">
+          <span className="text-slate-600 dark:text-slate-400">About Us</span>
+          <span className="text-slate-500">▶</span>
+          <span className="font-medium text-slate-800 dark:text-slate-200">Quality Policy & Objectives</span>
         </div>
 
-        {/* ALPHAONE */}
-        <div className="rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-6 shadow-sm">
-          <div className="flex items-center gap-3 mb-3">
-            <div className="w-10 h-10 rounded-lg bg-emerald-100 dark:bg-emerald-900/30 text-emerald-600 dark:text-emerald-300 grid place-items-center">
-              <User size={20} />
-            </div>
-            <h4 className="text-lg font-semibold">ALPHAONE</h4>
-          </div>
-          <p className="text-slate-700 dark:text-slate-300 mb-4">One contact person. Directly. Exactly.</p>
-          <ul className="space-y-2 text-slate-700 dark:text-slate-300">
-            <li className="flex items-start gap-2"><User className="mt-0.5" size={16}/> Single point of contact</li>
-            <li className="flex items-start gap-2"><MessageSquare className="mt-0.5" size={16}/> Clear and short communications</li>
-            <li className="flex items-start gap-2"><ShieldCheck className="mt-0.5" size={16}/> Easy decision making</li>
-          </ul>
+        {/* Main Header */}
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white mb-4">
+            Quality Policy & Objectives
+          </h2>
+          <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-emerald-500 mx-auto rounded-full mb-6" />
+          <p className="text-slate-700 dark:text-slate-300 max-w-3xl mx-auto text-lg">
+            Committed to excellence through stringent quality standards and customer-centric approach
+          </p>
         </div>
 
-        {/* ALPHAAGILE */}
-        <div className="rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-6 shadow-sm">
-          <div className="flex items-center gap-3 mb-3">
-            <div className="w-10 h-10 rounded-lg bg-amber-100 dark:bg-amber-900/30 text-amber-600 dark:text-amber-300 grid place-items-center">
-              <Lightbulb size={20} />
-            </div>
-            <h4 className="text-lg font-semibold">ALPHAAGILE</h4>
+        {/* Quality Policy Section */}
+        <div className="mb-16">
+          <h4 className="text-2xl md:text-3xl font-bold text-slate-400 dark:text-white mb-8 text-center">
+            Our Quality Commitment
+          </h4>
+          
+          <div className="bg-white/90 dark:bg-slate-800/90 backdrop-blur-sm rounded-2xl p-8 border border-slate-300 dark:border-slate-600 shadow-md">
+            <p className="text-slate-800 dark:text-slate-300 leading-relaxed text-lg text-justify">
+              Precise Tools operates in industry sectors which are dynamic and demand stringent quality requirements. Over the recent years, while keeping our focus on quality, we have attempted to raise the bar of the quality standards that can be achieved. We believe that quality is our duty and one of the most fundamental.
+            </p>
           </div>
-          <p className="text-slate-700 dark:text-slate-300 mb-4">Active to requests. Flexible. Swift.</p>
-          <ul className="space-y-2 text-slate-700 dark:text-slate-300">
-            <li className="flex items-start gap-2"><MessageSquare className="mt-0.5" size={16}/> Quick response to changes</li>
-            <li className="flex items-start gap-2"><Headphones className="mt-0.5" size={16}/> Expert guidance online and offline</li>
-            <li className="flex items-start gap-2"><ShieldCheck className="mt-0.5" size={16}/> Agile to customer needs</li>
-          </ul>
+        </div>
+
+        {/* Quality Vision 2020 */}
+        <div className="mb-16">
+          <div className="relative bg-gradient-to-r from-blue-100 to-emerald-100 dark:from-blue-900/30 dark:to-emerald-900/30 rounded-2xl p-8 border border-blue-300 dark:border-blue-600/50 shadow-md">
+            <div className="absolute top-4 right-4">
+              <Target className="text-blue-600 dark:text-blue-400" size={24} />
+            </div>
+            <h3 className="text-xl font-bold text-blue-900 dark:text-blue-100 mb-4">Quality Vision 2020</h3>
+            <p className="text-slate-800 dark:text-slate-300 leading-relaxed text-justify">
+              We aspire to be the most trusted and preferred partner to leading product developers across India and support them with our expertise in foundry tooling and dies. Defence and farm equipment will be a focus sector and we look forward to serving India in these foundational areas. Precise will also navigate around the globe in search of markets which give an opportunity to work on international projects and bring attention to the superior Indian product quality.
+            </p>
+          </div>
+        </div>
+
+        {/* Customer Centric Objectives */}
+        <div className="mb-8">
+          <h3 className="text-2xl md:text-3xl font-bold text-slate-900 dark:text-white mb-10 text-center">
+            Customer Centric Objectives
+          </h3>
+
+          <div className="grid md:grid-cols-3 gap-6">
+            {/* PRECISEDEPEND */}
+            <div className="group relative">
+              <div className="absolute -inset-2 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-2xl opacity-10 group-hover:opacity-20 transition-all duration-300" />
+              <div className="relative bg-white/95 dark:bg-slate-800/95 backdrop-blur-sm rounded-xl border border-slate-300 dark:border-slate-600 p-6 shadow-md hover:shadow-lg transition-all duration-300 h-full">
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="w-12 h-12 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl flex items-center justify-center shadow-lg">
+                    <Clock size={24} className="text-white" />
+                  </div>
+                  <h4 className="text-xl font-bold text-slate-900 dark:text-white">PRECISEDEPEND</h4>
+                </div>
+                <p className="text-slate-700 dark:text-slate-300 mb-4 font-medium">On time delivery. Reliability. Always.</p>
+                <ul className="space-y-3">
+                  <li className="flex items-center gap-3 text-slate-800 dark:text-slate-300">
+                    <ShieldCheck size={18} className="text-blue-500 flex-shrink-0" />
+                    <span>Delivery Commitment</span>
+                  </li>
+                  <li className="flex items-center gap-3 text-slate-800 dark:text-slate-300">
+                    <Headphones size={18} className="text-blue-500 flex-shrink-0" />
+                    <span>Technical Support</span>
+                  </li>
+                  <li className="flex items-center gap-3 text-slate-800 dark:text-slate-300">
+                    <Lightbulb size={18} className="text-blue-500 flex-shrink-0" />
+                    <span>Innovative Approach</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            {/* PRECISEONE */}
+            <div className="group relative">
+              <div className="absolute -inset-2 bg-gradient-to-r from-emerald-500 to-green-500 rounded-2xl opacity-10 group-hover:opacity-20 transition-all duration-300" />
+              <div className="relative bg-white/95 dark:bg-slate-800/95 backdrop-blur-sm rounded-xl border border-slate-300 dark:border-slate-600 p-6 shadow-md hover:shadow-lg transition-all duration-300 h-full">
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="w-12 h-12 bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-xl flex items-center justify-center shadow-lg">
+                    <User size={24} className="text-white" />
+                  </div>
+                  <h4 className="text-xl font-bold text-slate-900 dark:text-white">PRECISEONE</h4>
+                </div>
+                <p className="text-slate-700 dark:text-slate-300 mb-4 font-medium">One contact person. Directly. Exactly.</p>
+                <ul className="space-y-3">
+                  <li className="flex items-center gap-3 text-slate-800 dark:text-slate-300">
+                    <User size={18} className="text-emerald-500 flex-shrink-0" />
+                    <span>Single point of contact</span>
+                  </li>
+                  <li className="flex items-center gap-3 text-slate-800 dark:text-slate-300">
+                    <MessageSquare size={18} className="text-emerald-500 flex-shrink-0" />
+                    <span>Clear and short communications</span>
+                  </li>
+                  <li className="flex items-center gap-3 text-slate-800 dark:text-slate-300">
+                    <ShieldCheck size={18} className="text-emerald-500 flex-shrink-0" />
+                    <span>Easy decision making</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            {/* PRECISEAGILE */}
+            <div className="group relative">
+              <div className="absolute -inset-2 bg-gradient-to-r from-amber-500 to-orange-500 rounded-2xl opacity-10 group-hover:opacity-20 transition-all duration-300" />
+              <div className="relative bg-white/95 dark:bg-slate-800/95 backdrop-blur-sm rounded-xl border border-slate-300 dark:border-slate-600 p-6 shadow-md hover:shadow-lg transition-all duration-300 h-full">
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="w-12 h-12 bg-gradient-to-br from-amber-500 to-amber-600 rounded-xl flex items-center justify-center shadow-lg">
+                    <Lightbulb size={24} className="text-white" />
+                  </div>
+                  <h4 className="text-xl font-bold text-slate-900 dark:text-white">PRECISEAGILE</h4>
+                </div>
+                <p className="text-slate-700 dark:text-slate-300 mb-4 font-medium">Active to requests. Flexible. Swift.</p>
+                <ul className="space-y-3">
+                  <li className="flex items-center gap-3 text-slate-800 dark:text-slate-300">
+                    <MessageSquare size={18} className="text-amber-500 flex-shrink-0" />
+                    <span>Quick response to changes</span>
+                  </li>
+                  <li className="flex items-center gap-3 text-slate-800 dark:text-slate-300">
+                    <Headphones size={18} className="text-amber-500 flex-shrink-0" />
+                    <span>Expert guidance online and offline</span>
+                  </li>
+                  <li className="flex items-center gap-3 text-slate-800 dark:text-slate-300">
+                    <ShieldCheck size={18} className="text-amber-500 flex-shrink-0" />
+                    <span>Agile to customer needs</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Bottom Quote */}
+        <div className="text-center mt-12">
+          <div className="inline-flex items-center gap-4 px-6 py-3 bg-white/90 dark:bg-slate-800/90 backdrop-blur-sm rounded-2xl border border-slate-300 dark:border-slate-600 shadow-md">
+            <Award className="text-blue-600" size={20} />
+            <span className="text-sm text-slate-800 dark:text-slate-300 font-medium">
+              Excellence in every detail, commitment in every delivery
+            </span>
+            <Star className="text-amber-500" size={16} />
+          </div>
         </div>
       </div>
     </div>

@@ -35,23 +35,61 @@ export default function Certification(){
 
         <h2 className="text-2xl md:text-3xl font-bold text-slate-900 dark:text-white mb-6">CERTIFICATION</h2>
 
-        <div className="prose dark:prose-invert max-w-none space-y-4 mb-10">
-          <p>
-            Over the years Alpha has stood with foundries and other manufacturers to help their partners meet the stringent requirements of manufacturing sectors.
-            Consistent dedication has been an important asset at Alpha and at all instances we have streamlined our processes to meet the customer requirements.
-            This has brought appreciation from our esteemed customers on the quality and reliability of our products and services.
-          </p>
-          <p>
-            Alpha has received "Supplier of the Year" awards from multiple esteemed organisations, and we have strengthened our systems and support through the years.
-            This recognition has put Alpha at the lead in the tooling suppliers worldwide and has motivated us to innovate new manufacturing standards.
-          </p>
-          <p>
-            Based on our firm hold in precision, reliability and efficient service, we have earned the confidence of our customers in India and abroad across diverse domains.
-            These partnerships have helped us learn how to handle turnkey projects, develop better processes and deliver consistent value to our customers.
-          </p>
-          <p>
-            Industry standard quality certifications and professional management systems guide our operations, with safety regarded as the topmost principle in Alpha's work culture.
-          </p>
+        {/* Certificate Section - Updated for 4 certificates */}
+        <div className="bg-white dark:bg-slate-800 rounded-xl border-2 border-green-500/80 shadow-sm p-6 mb-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {/* ISO Certificate */}
+            <div className="flex flex-col items-center">
+              <div className="text-green-700 dark:text-green-400 font-semibold text-lg mb-4">ISO 9001:2015</div>
+              <div className="w-full rounded-lg overflow-hidden bg-white dark:bg-slate-700 grid place-items-center p-2">
+                <img
+                  src="/images/certificate1.png"
+                  alt="ISO 9001:2015 Certificate"
+                  className="w-full h-auto max-h-[300px] object-contain"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            
+            {/* GST Certificate */}
+            <div className="flex flex-col items-center">
+              <div className="text-green-700 dark:text-green-400 font-semibold text-lg mb-4">GST</div>
+              <div className="w-full rounded-lg overflow-hidden bg-white dark:bg-slate-700 grid place-items-center p-2">
+                <img
+                  src="/images/certificate2.jpg"
+                  alt="GST Certificate"
+                  className="w-full h-auto max-h-[300px] object-contain"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+
+            {/* IEC Certificate */}
+            <div className="flex flex-col items-center">
+              <div className="text-green-700 dark:text-green-400 font-semibold text-lg mb-4">IEC Certificate</div>
+              <div className="w-full rounded-lg overflow-hidden bg-white dark:bg-slate-700 grid place-items-center p-2">
+                <img
+                  src="/images/certificate3.png"
+                  alt="IEC Certificate"
+                  className="w-full h-auto max-h-[300px] object-contain"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+
+            {/* MPCB Certificate */}
+            <div className="flex flex-col items-center">
+              <div className="text-green-700 dark:text-green-400 font-semibold text-lg mb-4">MPCB Certificate</div>
+              <div className="w-full rounded-lg overflow-hidden bg-white dark:bg-slate-700 grid place-items-center p-2">
+                <img
+                  src="/images/certificate4.png"
+                  alt="MPCB Certificate"
+                  className="w-full h-auto max-h-[300px] object-contain"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
         </div>
 
         <div className="grid md:grid-cols-3 gap-4">

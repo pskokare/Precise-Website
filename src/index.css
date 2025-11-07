@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -5,14 +6,31 @@
 :root {
   --brand: #2c5aa0;
   --brand-light: #4a90e2;
+  --glass-bg: rgba(255, 255, 255, 0.1);
+  --glass-border: rgba(255, 255, 255, 0.2);
+  --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
 }
 
-html, body, #root { height: 100%; }
-body { @apply text-gray-800 antialiased; }
+html, body, #root { 
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+}
+
+body { 
+  @apply text-gray-800 antialiased bg-gradient-to-br from-gray-100 to-gray-200;
+}
+
+.glass-effect {
+  background: var(--glass-bg);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
 
 .bg-animation {
-  position: fixed; inset: 0; z-index: -1; opacity: .05;
-  background: linear-gradient(45deg, #667eea, #764ba2, #f093fb, #4facfe);
+  position: fixed; inset: 0; z-index: -1; opacity: .08;
+  background: linear-gradient(45deg, #3b82f6, #6366f1, #8b5cf6, #06b6d4);
   background-size: 400% 400%;
   animation: gradientShift 15s ease infinite;
 }
@@ -23,9 +41,87 @@ body { @apply text-gray-800 antialiased; }
   100% { background-position: 0% 50%; }
 }
 
-.particle { position: fixed; width: 4px; height: 4px; background: rgba(74,144,226,.3); border-radius: 9999px; pointer-events:none; z-index:-1; }
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
 
-.section-title { @apply text-4xl md:text-5xl font-bold text-brand mb-4 inline-block; }
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Glowing image border effect */
+.image-glow {
+  position: relative;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.image-glow::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(45deg, #3b82f6, #6366f1, #8b5cf6, #06b6d4);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+  z-index: -1;
+}
+
+.image-glow:hover img {
+  transform: scale(1.05);
+}
+
+.image-glow img {
+  transition: transform 0.3s ease;
+}
+
+.particle { 
+  position: fixed; 
+  width: 4px; 
+  height: 4px; 
+  background: rgba(74,144,226,.3); 
+  border-radius: 9999px; 
+  pointer-events: none; 
+  z-index: -1; 
+}
+
+.section-title { 
+  @apply text-4xl md:text-5xl font-bold text-gray-800 mb-4 inline-block;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+/* Hover underline for section titles */
+.section-title {
+  position: relative;
+}
+.section-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  height: 3px;
+  width: 100%;
+  background: linear-gradient(90deg, var(--brand), var(--brand-light));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .25s ease;
+  border-radius: 9999px;
+}
+.section-title:hover::after {
+  transform: scaleX(1);
+}
+
+/* Reusable hover underline utility */
+.hover-underline { position: relative; display: inline-block; }
+.hover-underline::after {
+  content: "";
+  position: absolute;
+  left: 0; bottom: -4px; height: 2px; width: 100%;
+  background: linear-gradient(90deg, var(--brand), var(--brand-light));
+  transform: scaleX(0); transform-origin: left; transition: transform .25s ease;
+  border-radius: 9999px;
+}
+.hover-underline:hover::after { transform: scaleX(1); }
 
 /* Utility for card reveal */
 .reveal { opacity: 0; transform: translateY(40px); transition: all .6s; }

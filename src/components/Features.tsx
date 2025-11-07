@@ -2,7 +2,7 @@ import React, { useEffect } from 'react'
 
 const items = [
   { icon: '📊', title: '2 Decade of Experience', text: 'Proven track record in delivering quality tooling solutions to various industries' },
-  { icon: '✓', title: 'ISO 9001:2008 Certified', text: 'Quality management system certified for excellence' },
+  { icon: '✓', title: 'ISO 9001:2015 Certified', text: 'Quality management system certified for excellence' },
   { icon: '🎯', title: 'Quality Assurance', text: 'Rigorous quality control and testing procedures for perfect results' },
   { icon: '😊', title: 'Customer Satisfaction', text: 'Dedicated to meeting and exceeding client expectations every time' },
   { icon: '⚡', title: 'On Time Delivery', text: 'Committed to project timelines and meeting deadlines consistently' },

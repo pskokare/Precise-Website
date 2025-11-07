@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Redirecting…</title>
+    <meta http-equiv="refresh" content="0; url=/#/gallery" />
+    <script>
+      // JS fallback redirect
+      (function(){
+        var target = '/#/gallery';
+        if (location.hash !== '#/gallery') location.replace(target);
+      })();
+    </script>
+    <style>
+      html,body{height:100%;margin:0;font-family:system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;}
+      .box{height:100%;display:grid;place-items:center;color:#0f172a;background:#f8fafc}
+      .card{padding:16px 20px;border:1px solid rgba(0,0,0,.08);border-radius:12px;background:#fff;box-shadow:0 8px 24px rgba(0,0,0,.06)}
+      a{color:#16a34a;text-decoration:none}
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <div class="card">
+        Redirecting to the Gallery… If you are not redirected, <a href="/#/gallery">click here</a>.
+      </div>
+    </div>
+  </body>
+</html>

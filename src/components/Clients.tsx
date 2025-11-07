@@ -1,43 +1,44 @@
 import React from 'react'
 
 const clients = [
-  'ARMSTRONG PUMPS',
-  'ASHOK IRON WORKS',
-  'ASHOK LEYLAND',
-  'ATLAS COPCO',
-  'ATLAS COMPONENTS LTD',
-  'ARAI',
-  'BADVE GROUP',
-  'BAJAJ AUTO LTD',
-  'CATTERPILLAR INDIA LTD',
-  'COPARO LTD',
-  'CROPMTON GREAVES LTD',
-  'CUMMINS INDIA LTD',
-  'EATON CORPORATION',
-  'FOSECO (I) LTD',
-  'FAURECIA AUTOMOBILE',
-  'GENERAL ELECTRIC',
-  'GODREJ GROUP',
-  'HANSEN DRIVES',
-  'HINDUSTAN AERONAUTICS LTD',
-  'HINDUSTAN MOTORS',
-  'KARTAR AGRO INDUSTRIES',
-  'KIRLOSKAR BROTHERS',
-  'LARSEN & TUBRO',
-  'MAHINDRA & MAHINDRA LTD',
-  'NEOSYM INDUSTRY LTD',
-  'NEW HOLLAND TRACTORS',
-  'PIAGGIO',
-  'PREET GROUP',
-  'SAROJ',
-  'SEACO PVT LTD',
-  'SONALIKA INTERNATIONAL',
-  'PUNJAB TRACTORS LTD',
-  'TATA MOTORS',
-  'TEXMACO',
+  'MAHABAL METALS PVT LTD. SANGALI (MH), RUDRAPU',
+  'MUKAND LTD, MUMBAI',
+  'KHARAGPUR MRTAL REFORMING PVT LTD. KOLKATA',
+  'COOPER CORPORATION LTD. SATARA.MH',
+  'EMERSON CLIMATE TECHNOLOGY, KARAD.MH',
+  'JAMANA AUTO INDUSTRIES LTD, GWALHER.',
+  'RAYCHEM RPG PVT LTD, BARODA.GJ',
+  'VARUN CASTINGS PVT LTD RAJKOT',
+  'SUSHA FOUNDERS & ENGINEERS, SURAT. GJ',
+  'MUTHA ENGINEERING GROUP.SATARA.MH',
+  'KOHLER INDIA PVT LTD BHARUCH. GJ',
+  'SOUTHERN INDIA STEELCAST PVT LTD. HOSUR (TN)',
+  'IBCC INDUSTRIES (WI,USA/ AHEMADABAD)',
+  'DUCAST FACTORY LLC , UAE (ABUDHABI/DUBAI)'
 ]
 
-const logoMap: Record<string, string> = {}
+const logoFiles = [
+  'logo1.png',
+  'logo2.png',
+  'logo3.jpeg',
+  'logo4.png',
+  'logo5.png',
+  'logo6.png',
+  'logo7.png',
+  'logo8.png',
+  'logo9.png',
+  'logo10.png',
+  'logo11.png',
+  'logo12.jpeg',
+  'logo13.png',
+  'logo14.png',
+]
+
+const logoMap: Record<string, string> = clients.reduce((acc, name, idx) => {
+  const file = logoFiles[idx]
+  if (file) acc[name] = `/images/${file}`
+  return acc
+}, {} as Record<string, string>)
 
 export default function Clients(){
   return (
@@ -56,13 +57,12 @@ export default function Clients(){
       </div>
 
       <div className="max-w-7xl mx-auto px-4 md:px-8 py-12 md:py-16">
-        <h2 className="section-title">Our Clients</h2>
         <div className="text-sm text-slate-500 dark:text-slate-400 mt-1">Home  Our Clients</div>
 
         <div className="mt-10 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 md:gap-6">
           {clients.map((name) => (
             <div key={name} className="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4 flex flex-col items-center shadow-sm">
-              <div className="w-full aspect-[5/3] grid place-items-center overflow-hidden rounded-md border border-slate-200 dark:border-slate-700">
+              <div className="w-full aspect-[5/3] grid place-items-center overflow-hidden rounded-md border border-slate-200 dark:border-slate-700 gradient-border">
                 <img
                   src={logoMap[name] || 'https://dummyimage.com/300x180/ffffff/999999.png&text=Logo'}
                   alt={name}
