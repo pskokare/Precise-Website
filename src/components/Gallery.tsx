@@ -201,12 +201,7 @@ function App() {
                   ))}
                 </div>
 
-                <div className="text-center pt-4 border-t border-slate-200">
-                  <div className="inline-flex items-center gap-2 text-sm text-slate-500 font-semibold">
-                    <Eye className="w-4 h-4" />
-                    <span>{section.images.length} High Quality Images</span>
-                  </div>
-                </div>
+                
               </div>
 
               <div className={`absolute inset-0 bg-gradient-to-br ${section.accentColor} opacity-0 group-hover:opacity-5 transition-opacity duration-500 pointer-events-none`}></div>
