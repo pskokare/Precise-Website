@@ -170,14 +170,14 @@ export default function ProductPortfolio() {
                   <div className="space-y-6">
                     {product.sections.map((section, sectionIdx) => (
                       <div key={sectionIdx} className="bg-white dark:bg-slate-800 rounded-xl p-5 shadow-lg border border-slate-200 dark:border-slate-700">
-                        <h4 className="font-semibold metal-text-static-dark mb-4 text-lg border-b border-slate-200 dark:border-slate-600 pb-2">
+                        <h4 className="font-semibold text-slate-900 dark:text-slate-200 mb-4 text-lg border-b border-slate-200 dark:border-slate-600 pb-2">
                           {section.title}
                         </h4>
                         <ul className="space-y-2">
                           {section.features.map((feature, i) => (
                             <li key={i} className="flex items-start gap-3">
                               <span className="text-brand-light mt-1">✓</span>
-                              <span className="text-gray-700 dark:text-slate-300">{feature}</span>
+                              <span className="text-slate-800 dark:text-slate-300">{feature}</span>
                             </li>
                           ))}
                         </ul>
@@ -185,7 +185,7 @@ export default function ProductPortfolio() {
                     ))}
                     {/* Contact Info */}
                     <div className="bg-gradient-to-r from-brand/10 to-brand-light/10 rounded-xl p-5 border border-brand/20">
-                      <p className="text-center text-gray-700 dark:text-slate-300">
+                      <p className="text-center text-slate-800 dark:text-slate-300">
                         <strong>Contact us:</strong>{' '}
                         <a href={`mailto:${product.contact}`} className="text-brand hover:text-brand-light transition-colors">
                           {product.contact}
@@ -223,12 +223,12 @@ export default function ProductPortfolio() {
 
                         {/* PRO-E Section */}
                         <div className="space-y-4">
-                          <h5 className="font-bold text-lg text-gray-800 dark:text-slate-200 border-b border-slate-200 dark:border-slate-600 pb-2">
+                          <h5 className="font-bold text-lg text-slate-800 dark:text-slate-300 border-b border-slate-200 dark:border-slate-600 pb-2">
                             Other Software
                           </h5>
                           <div className="bg-gray-50 dark:bg-slate-700 rounded-lg p-4 border border-slate-200 dark:border-slate-600 h-full flex items-center justify-center">
                             <div className="text-center">
-                              <span className="font-bold text-lg text-gray-700 dark:text-slate-300">
+                              <span className="font-bold text-lg text-slate-800 dark:text-slate-300">
                                 {product.software.proE}
                               </span>
                             </div>
@@ -246,9 +246,9 @@ export default function ProductPortfolio() {
                         <table className="w-full min-w-full border-collapse">
                           <thead>
                             <tr className="bg-gray-100 dark:bg-slate-700">
-                              <th className="text-left py-3 px-4 font-bold text-gray-700 dark:text-slate-300 border border-slate-300 dark:border-slate-600">Sr.No</th>
-                              <th className="text-left py-3 px-4 font-bold text-gray-700 dark:text-slate-300 border border-slate-300 dark:border-slate-600">Skill Set</th>
-                              <th className="text-left py-3 px-4 font-bold text-gray-700 dark:text-slate-300 border border-slate-300 dark:border-slate-600">Number of Resources</th>
+                              <th className="text-left py-3 px-4 font-bold text-slate-800 dark:text-slate-300 border border-slate-300 dark:border-slate-600">Sr.No</th>
+                              <th className="text-left py-3 px-4 font-bold text-slate-800 dark:text-slate-300 border border-slate-300 dark:border-slate-600">Skill Set</th>
+                              <th className="text-left py-3 px-4 font-bold text-slate-800 dark:text-slate-300 border border-slate-300 dark:border-slate-600">Number of Resources</th>
                             </tr>
                           </thead>
                           <tbody>
@@ -258,8 +258,8 @@ export default function ProductPortfolio() {
                                 className={`transition-colors hover:bg-gray-50 dark:hover:bg-slate-700 ${index % 2 === 0 ? 'bg-white dark:bg-slate-800' : 'bg-gray-50 dark:bg-slate-700/40'}`}
                               >
                                 <td className="py-3 px-4 text-slate-700 dark:text-slate-400 border border-slate-300 dark:border-slate-600 font-medium">{index + 1}</td>
-                                <td className="py-3 px-4 text-gray-700 dark:text-slate-300 border border-slate-300 dark:border-slate-600">{skill.skill}</td>
-                                <td className="py-3 px-4 text-gray-700 dark:text-slate-300 border border-slate-300 dark:border-slate-600 font-bold text-center">{skill.resources}</td>
+                                <td className="py-3 px-4 text-slate-800 dark:text-slate-300 border border-slate-300 dark:border-slate-600">{skill.skill}</td>
+                                <td className="py-3 px-4 text-slate-800 dark:text-slate-300 border border-slate-300 dark:border-slate-600 font-bold text-center">{skill.resources}</td>
                               </tr>
                             ))}
                           </tbody>
@@ -291,7 +291,7 @@ export default function ProductPortfolio() {
                                   {index + 1}
                                 </div>
                                 <div>
-                                  <p className="text-gray-700 dark:text-slate-300 leading-relaxed font-medium group-hover:text-brand dark:group-hover:text-brand-light transition-colors duration-300">
+                                  <p className="text-slate-800 dark:text-slate-300 leading-relaxed font-medium group-hover:text-brand dark:group-hover:text-brand-light transition-colors duration-300">
                                     {capability}
                                   </p>
                                 </div>
@@ -326,10 +326,10 @@ export default function ProductPortfolio() {
                         <table className="w-full min-w-full border-collapse">
                           <thead>
                             <tr className="bg-gray-100 dark:bg-slate-700">
-                              <th className="text-center py-4 px-4 font-bold text-gray-700 dark:text-slate-300 border-2 border-slate-300 dark:border-slate-600">Sr.No</th>
-                              <th className="text-center py-4 px-4 font-bold text-gray-700 dark:text-slate-300 border-2 border-slate-300 dark:border-slate-600">Particular</th>
-                              <th className="text-center py-4 px-4 font-bold text-gray-700 dark:text-slate-300 border-2 border-slate-300 dark:border-slate-600">Make</th>
-                              <th className="text-center py-4 px-4 font-bold text-gray-700 dark:text-slate-300 border-2 border-slate-300 dark:border-slate-600">Range</th>
+                              <th className="text-center py-4 px-4 font-bold text-slate-800 dark:text-slate-300 border-2 border-slate-300 dark:border-slate-600">Sr.No</th>
+                              <th className="text-center py-4 px-4 font-bold text-slate-800 dark:text-slate-300 border-2 border-slate-300 dark:border-slate-600">Particular</th>
+                              <th className="text-center py-4 px-4 font-bold text-slate-800 dark:text-slate-300 border-2 border-slate-300 dark:border-slate-600">Make</th>
+                              <th className="text-center py-4 px-4 font-bold text-slate-800 dark:text-slate-300 border-2 border-slate-300 dark:border-slate-600">Range</th>
                             </tr>
                           </thead>
                           <tbody>
@@ -341,13 +341,13 @@ export default function ProductPortfolio() {
                                 <td className="text-center py-3 px-4 text-slate-700 dark:text-slate-400 border-2 border-slate-300 dark:border-slate-600 font-bold">
                                   {instrument.srNo}
                                 </td>
-                                <td className="py-3 px-4 text-gray-700 dark:text-slate-300 border-2 border-slate-300 dark:border-slate-600 font-medium">
+                                <td className="py-3 px-4 text-slate-800 dark:text-slate-300 border-2 border-slate-300 dark:border-slate-600 font-medium">
                                   {instrument.particular}
                                 </td>
-                                <td className="text-center py-3 px-4 text-gray-700 dark:text-slate-300 border-2 border-slate-300 dark:border-slate-600">
+                                <td className="text-center py-3 px-4 text-slate-800 dark:text-slate-300 border-2 border-slate-300 dark:border-slate-600">
                                   {instrument.make}
                                 </td>
-                                <td className="text-center py-3 px-4 text-gray-700 dark:text-slate-300 border-2 border-slate-300 dark:border-slate-600">
+                                <td className="text-center py-3 px-4 text-slate-800 dark:text-slate-300 border-2 border-slate-300 dark:border-slate-600">
                                   {instrument.range}
                                 </td>
                               </tr>
@@ -359,10 +359,10 @@ export default function ProductPortfolio() {
                       {/* Additional Info */}
                       <div className="mt-6 bg-gradient-to-r from-brand/5 to-brand-light/5 rounded-lg p-4 border border-brand/20">
                         <div className="text-center">
-                          <h6 className="font-semibold text-gray-700 dark:text-slate-300 mb-2">
+                          <h6 className="font-semibold text-slate-800 dark:text-slate-300 mb-2">
                             Precision Measurement Equipment
                           </h6>
-                          <p className="text-sm text-gray-600 dark:text-slate-400">
+                          <p className="text-sm text-slate-700 dark:text-slate-400">
                             High-quality measuring instruments from leading brands for accurate dimensional verification and quality control
                           </p>
                         </div>
@@ -384,7 +384,7 @@ export default function ProductPortfolio() {
                               </div>
                               <div>
                                 <h5 className="font-bold text-lg text-gray-800">{step.title}</h5>
-                                <p className="text-gray-700 text-sm mt-1">{step.description}</p>
+                                <p className="text-slate-800 text-sm mt-1">{step.description}</p>
                               </div>
                             </div>
                             
@@ -405,7 +405,7 @@ export default function ProductPortfolio() {
                       {product.features.map((feature, i) => (
                         <li key={i} className="flex items-start gap-3">
                           <span className="text-brand-light mt-1">✓</span>
-                          <span className="text-gray-700 dark:text-slate-300">{feature}</span>
+                          <span className="text-slate-800 dark:text-slate-300">{feature}</span>
                         </li>
                       ))}
                     </ul>
