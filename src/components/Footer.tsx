@@ -9,12 +9,20 @@ export default function Footer(){
           {/* Left: Logo + About */}
           <div>
             <div className="flex items-center gap-4 mb-4">
-              <img
-                src="/images/preciselogo.jpg"
-                alt="Precise Logo"
-                className="h-20 md:h-24 w-auto object-contain bg-white p-2 rounded-lg shadow-md"
-                loading="lazy"
-              />
+              <button
+                type="button"
+                aria-label="Scroll to top"
+                onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+                className="group focus:outline-none"
+                title="Back to top"
+              >
+                <img
+                  src="/images/preciselogo.jpg"
+                  alt="Precise Logo"
+                  className="h-20 md:h-24 w-auto object-contain bg-white p-2 rounded-lg shadow-md cursor-pointer transition group-hover:shadow-lg"
+                  loading="lazy"
+                />
+              </button>
             </div>
             <p className="text-slate-300 leading-relaxed mt-6">
               Precise is a trusted partner for tooling, dies, fixtures, and foundry solutions. We combine

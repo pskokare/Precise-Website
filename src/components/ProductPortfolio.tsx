@@ -159,9 +159,9 @@ export default function ProductPortfolio() {
               <div className={`${['design and mfg capability', 'product design', 'conventional measuring instrument', 'foundry tool & developement'].includes(product.id) ? '' : (idx % 2 === 1 ? 'md:order-2' : '')}`}>
                 <div className="inline-flex items-center gap-3 mb-4">
                   <span className="text-5xl">{product.icon}</span>
-                  <h3 className="text-3xl font-bold text-brand hover-underline">{product.title}</h3>
+                  <h3 className="text-3xl font-bold metal-text-static-dark hover-underline">{product.title}</h3>
                 </div>
-                <p className="text-lg text-gray-600 dark:text-slate-300 mb-4 leading-relaxed">
+                <p className="text-lg text-slate-700 dark:text-slate-300 mb-4 leading-relaxed">
                   {product.description}
                 </p>
                 
@@ -170,7 +170,7 @@ export default function ProductPortfolio() {
                   <div className="space-y-6">
                     {product.sections.map((section, sectionIdx) => (
                       <div key={sectionIdx} className="bg-white dark:bg-slate-800 rounded-xl p-5 shadow-lg border border-slate-200 dark:border-slate-700">
-                        <h4 className="font-semibold text-brand mb-4 text-lg border-b border-slate-200 dark:border-slate-600 pb-2">
+                        <h4 className="font-semibold metal-text-static-dark mb-4 text-lg border-b border-slate-200 dark:border-slate-600 pb-2">
                           {section.title}
                         </h4>
                         <ul className="space-y-2">
@@ -198,7 +198,7 @@ export default function ProductPortfolio() {
                   <div className="space-y-6">
                     {/* Software Section */}
                     <div className="bg-white dark:bg-slate-800 rounded-xl p-6 shadow-lg border-2 border-slate-300 dark:border-slate-600">
-                      <h4 className="font-bold text-2xl text-brand mb-6 text-center border-b border-slate-200 dark:border-slate-600 pb-3">
+                      <h4 className="font-bold text-2xl metal-text-static-dark mb-6 text-center border-b border-slate-200 dark:border-slate-600 pb-3">
                         DESIGN AND MFG CAPABILITY
                       </h4>
                       
@@ -209,10 +209,10 @@ export default function ProductPortfolio() {
                             {product.software.delcam.title}
                           </h5>
                           <div className="bg-gray-50 dark:bg-slate-700 rounded-lg p-4 border border-slate-200 dark:border-slate-600">
-                            <h6 className="font-semibold text-gray-700 dark:text-slate-300 mb-3 text-center">Autodesk</h6>
+                            <h6 className="font-semibold text-slate-700 dark:text-slate-300 mb-3 text-center">Autodesk</h6>
                             <ul className="space-y-2">
                               {product.software.delcam.items.map((item, i) => (
-                                <li key={i} className="flex items-center gap-3 text-gray-600 dark:text-slate-400 p-2 bg-white dark:bg-slate-600 rounded border border-slate-200 dark:border-slate-500">
+                                <li key={i} className="flex items-center gap-3 text-slate-700 dark:text-slate-400 p-2 bg-white dark:bg-slate-600 rounded border border-slate-200 dark:border-slate-500">
                                   <span className="w-2 h-2 bg-brand rounded-full flex-shrink-0"></span>
                                   <span className="font-medium">{item}</span>
                                 </li>
@@ -239,7 +239,7 @@ export default function ProductPortfolio() {
 
                     {/* Skill Set Table */}
                     <div className="bg-white dark:bg-slate-800 rounded-xl p-6 shadow-lg border-2 border-slate-300 dark:border-slate-600">
-                      <h4 className="font-bold text-xl text-brand mb-6 text-center">
+                      <h4 className="font-bold text-xl metal-text-static-dark mb-6 text-center">
                         SKILL SET & RESOURCES
                       </h4>
                       <div className="overflow-x-auto">
@@ -253,8 +253,11 @@ export default function ProductPortfolio() {
                           </thead>
                           <tbody>
                             {product.skillSet.map((skill, index) => (
-                              <tr key={index} className="hover:bg-gray-50 dark:hover:bg-slate-700 transition-colors">
-                                <td className="py-3 px-4 text-gray-600 dark:text-slate-400 border border-slate-300 dark:border-slate-600 font-medium">{index + 1}</td>
+                              <tr
+                                key={index}
+                                className={`transition-colors hover:bg-gray-50 dark:hover:bg-slate-700 ${index % 2 === 0 ? 'bg-white dark:bg-slate-800' : 'bg-gray-50 dark:bg-slate-700/40'}`}
+                              >
+                                <td className="py-3 px-4 text-slate-700 dark:text-slate-400 border border-slate-300 dark:border-slate-600 font-medium">{index + 1}</td>
                                 <td className="py-3 px-4 text-gray-700 dark:text-slate-300 border border-slate-300 dark:border-slate-600">{skill.skill}</td>
                                 <td className="py-3 px-4 text-gray-700 dark:text-slate-300 border border-slate-300 dark:border-slate-600 font-bold text-center">{skill.resources}</td>
                               </tr>
@@ -268,7 +271,7 @@ export default function ProductPortfolio() {
                   /* Special layout for Product Design */
                   <div className="space-y-6">
                     <div className="bg-white dark:bg-slate-800 rounded-xl p-6 shadow-lg border-2 border-slate-300 dark:border-slate-600">
-                      <h4 className="font-bold text-2xl text-brand mb-6 text-center border-b border-slate-200 dark:border-slate-600 pb-3">
+                      <h4 className="font-bold text-2xl metal-text-static-dark mb-6 text-center border-b border-slate-200 dark:border-slate-600 pb-3">
                         PRODUCT DESIGN
                       </h4>
                       
@@ -301,10 +304,10 @@ export default function ProductPortfolio() {
                       {/* Additional Features */}
                       <div className="bg-gradient-to-r from-brand/5 to-brand-light/5 rounded-lg p-4 border border-brand/20">
                         <div className="text-center">
-                          <h6 className="font-semibold text-gray-700 dark:text-slate-300 mb-2">
+                          <h6 className="font-semibold text-slate-800 dark:text-slate-300 mb-2">
                             Advanced CAD Solutions
                           </h6>
-                          <p className="text-sm text-gray-600 dark:text-slate-400">
+                          <p className="text-sm text-slate-700 dark:text-slate-400">
                             Comprehensive design services for casting patterns, dies, moulds, and precision tooling
                           </p>
                         </div>
@@ -315,7 +318,7 @@ export default function ProductPortfolio() {
                   /* Special layout for Conventional Measuring Instruments */
                   <div className="space-y-6">
                     <div className="bg-white dark:bg-slate-800 rounded-xl p-6 shadow-lg border-2 border-slate-300 dark:border-slate-600">
-                      <h4 className="font-bold text-2xl text-brand mb-6 text-center border-b border-slate-200 dark:border-slate-600 pb-3">
+                      <h4 className="font-bold text-2xl metal-text-static-dark mb-6 text-center border-b border-slate-200 dark:border-slate-600 pb-3">
                         CONVENTIONAL MEASURING INSTRUMENTS
                       </h4>
                       
@@ -331,8 +334,11 @@ export default function ProductPortfolio() {
                           </thead>
                           <tbody>
                             {product.instruments.map((instrument, index) => (
-                              <tr key={index} className="hover:bg-gray-50 dark:hover:bg-slate-700 transition-colors">
-                                <td className="text-center py-3 px-4 text-gray-600 dark:text-slate-400 border-2 border-slate-300 dark:border-slate-600 font-bold">
+                              <tr
+                                key={index}
+                                className={`transition-colors hover:bg-gray-50 dark:hover:bg-slate-700 ${index % 2 === 0 ? 'bg-white dark:bg-slate-800' : 'bg-gray-50 dark:bg-slate-700/40'}`}
+                              >
+                                <td className="text-center py-3 px-4 text-slate-700 dark:text-slate-400 border-2 border-slate-300 dark:border-slate-600 font-bold">
                                   {instrument.srNo}
                                 </td>
                                 <td className="py-3 px-4 text-gray-700 dark:text-slate-300 border-2 border-slate-300 dark:border-slate-600 font-medium">
@@ -394,7 +400,7 @@ export default function ProductPortfolio() {
                 ) : (
                   /* Standard layout for other products */
                   <div className="bg-white dark:bg-slate-800 rounded-xl p-5 shadow-lg">
-                    <h4 className="font-semibold text-brand mb-4 text-lg">Key Features:</h4>
+                    <h4 className="font-semibold metal-text mb-4 text-lg">Key Features:</h4>
                     <ul className="space-y-2">
                       {product.features.map((feature, i) => (
                         <li key={i} className="flex items-start gap-3">

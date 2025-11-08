@@ -17,10 +17,10 @@ export default function Certification(){
         <img
           src="/images/certificationpage.jpg"
           alt="Certification"
-          className="absolute inset-0 w-full h-full object-cover scale-105 blur-sm"
+          className="absolute inset-0 w-full h-full object-cover scale-105"
           loading="lazy"
         />
-        <div className="absolute inset-0 backdrop-blur-sm bg-black/40 grid place-items-center">
+        <div className="absolute inset-0 bg-black/40 grid place-items-center">
           <h1 className="text-3xl md:text-4xl font-extrabold text-white tracking-wide">CERTIFICATION</h1>
         </div>
       </div>
@@ -41,11 +41,11 @@ export default function Certification(){
             {/* ISO Certificate */}
             <div className="flex flex-col items-center">
               <div className="text-green-700 dark:text-green-400 font-semibold text-lg mb-4">ISO 9001:2015</div>
-              <div className="w-full rounded-lg overflow-hidden bg-white dark:bg-slate-700 grid place-items-center p-2">
+              <div className="group w-full rounded-lg overflow-hidden bg-white dark:bg-slate-700 grid place-items-center p-2">
                 <img
                   src="/images/certificate1.png"
                   alt="ISO 9001:2015 Certificate"
-                  className="w-full h-auto max-h-[300px] object-contain"
+                  className="w-full h-auto max-h-[300px] object-contain transition-transform duration-300 ease-out group-hover:scale-110 cursor-zoom-in"
                   loading="lazy"
                 />
               </div>
@@ -54,11 +54,11 @@ export default function Certification(){
             {/* GST Certificate */}
             <div className="flex flex-col items-center">
               <div className="text-green-700 dark:text-green-400 font-semibold text-lg mb-4">GST</div>
-              <div className="w-full rounded-lg overflow-hidden bg-white dark:bg-slate-700 grid place-items-center p-2">
+              <div className="group w-full rounded-lg overflow-hidden bg-white dark:bg-slate-700 grid place-items-center p-2">
                 <img
                   src="/images/certificate2.jpg"
                   alt="GST Certificate"
-                  className="w-full h-auto max-h-[300px] object-contain"
+                  className="w-full h-auto max-h-[300px] object-contain transition-transform duration-300 ease-out group-hover:scale-110 cursor-zoom-in"
                   loading="lazy"
                 />
               </div>
@@ -67,11 +67,11 @@ export default function Certification(){
             {/* IEC Certificate */}
             <div className="flex flex-col items-center">
               <div className="text-green-700 dark:text-green-400 font-semibold text-lg mb-4">IEC Certificate</div>
-              <div className="w-full rounded-lg overflow-hidden bg-white dark:bg-slate-700 grid place-items-center p-2">
+              <div className="group w-full rounded-lg overflow-hidden bg-white dark:bg-slate-700 grid place-items-center p-2">
                 <img
                   src="/images/certificate3.png"
                   alt="IEC Certificate"
-                  className="w-full h-auto max-h-[300px] object-contain"
+                  className="w-full h-auto max-h-[300px] object-contain transition-transform duration-300 ease-out group-hover:scale-110 cursor-zoom-in"
                   loading="lazy"
                 />
               </div>
@@ -80,11 +80,11 @@ export default function Certification(){
             {/* MPCB Certificate */}
             <div className="flex flex-col items-center">
               <div className="text-green-700 dark:text-green-400 font-semibold text-lg mb-4">MPCB Certificate</div>
-              <div className="w-full rounded-lg overflow-hidden bg-white dark:bg-slate-700 grid place-items-center p-2">
+              <div className="group w-full rounded-lg overflow-hidden bg-white dark:bg-slate-700 grid place-items-center p-2">
                 <img
                   src="/images/certificate4.png"
                   alt="MPCB Certificate"
-                  className="w-full h-auto max-h-[300px] object-contain"
+                  className="w-full h-auto max-h-[300px] object-contain transition-transform duration-300 ease-out group-hover:scale-110 cursor-zoom-in"
                   loading="lazy"
                 />
               </div>
@@ -95,7 +95,7 @@ export default function Certification(){
         <div className="grid md:grid-cols-3 gap-4">
           {highlights.map(({icon: Icon, title}) => (
             <div key={title} className="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-5 flex items-center gap-3">
-              <div className="w-10 h-10 rounded-lg bg-sky-100 dark:bg-sky-900/30 text-sky-600 dark:text-sky-300 grid place-items-center">
+              <div className="w-10 h-10 rounded-lg bg-sky-100 dark:bg-sky-900/30 text-sky-700 dark:text-sky-300 grid place-items-center">
                 <Icon size={20} />
               </div>
               <div className="font-semibold text-slate-800 dark:text-slate-200">{title}</div>

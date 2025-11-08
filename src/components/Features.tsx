@@ -21,13 +21,13 @@ export default function Features(){
 
   return (
     <div>
-      <h2 className="section-title">WHY CHOOSE US</h2>
+      <h4 className="section-title-sm">Why Choose Us</h4>
       <div className="grid md:grid-cols-3 gap-8 mt-10">
         {items.map((it, idx)=> (
           <div key={idx} className="feature-card text-center p-10 rounded-2xl bg-white dark:bg-slate-900 shadow-soft hover:shadow-2xl transition hover:-translate-y-2 hover:rotate-1">
             <div className="w-24 h-24 grid place-items-center rounded-full bg-gradient-to-br from-brand to-brand-light text-white text-3xl mx-auto mb-6 shadow-xl transition will-change-transform">{it.icon}</div>
             <h3 className="text-xl font-bold text-brand mb-2">{it.title}</h3>
-            <p className="text-gray-600 dark:text-slate-300 leading-relaxed">{it.text}</p>
+            <p className="text-slate-700 dark:text-slate-300 leading-relaxed">{it.text}</p>
           </div>
         ))}
       </div>

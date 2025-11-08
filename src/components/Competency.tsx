@@ -19,13 +19,13 @@ export default function Competency(){
 
   return (
     <div className="relative z-10 max-w-7xl mx-auto px-4 md:px-8">
-      <h2 className="section-title text-white">WHAT MAKES US COMPETENT?</h2>
+      <h2 className="section-title-sm">What Makes us Competent?</h2>
       <div className="grid md:grid-cols-2 gap-6 mt-10">
         {items.map((it, idx)=> (
           <div key={idx} className="competency-card bg-white/95 dark:bg-slate-900/80 backdrop-blur p-8 rounded-2xl cursor-pointer overflow-hidden transition hover:-translate-y-2 hover:scale-[1.01] hover:shadow-2xl relative">
             <div className="absolute inset-0 -left-full bg-gradient-to-r from-transparent via-brand/30 to-transparent transition-all duration-700 hover:left-full"/>
             <h3 className="text-2xl font-bold text-brand mb-2">{it.title}</h3>
-            <p className="text-gray-600 dark:text-slate-300 text-lg leading-relaxed">{it.text}</p>
+            <p className="text-slate-700 dark:text-slate-300 text-lg leading-relaxed">{it.text}</p>
           </div>
         ))}
       </div>

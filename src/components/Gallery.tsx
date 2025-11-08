@@ -12,10 +12,10 @@ function App() {
     {
       title: "Shell Mould 2 Wheeler Cylinder Block",
       subtitle: "Precision Engineered Patterns",
-      borderColor: "border-red-500",
-      bgColor: "bg-red-50",
-      hoverColor: "hover:border-red-600",
-      accentColor: "from-red-500 to-red-600",
+      borderColor: "border-brand/60",
+      bgColor: "bg-slate-50",
+      hoverColor: "hover:border-brand-light",
+      accentColor: "from-brand to-brand-light",
       images: [
         "/images/productgallary1.png",
         "/images/productgallary2.jpg",
@@ -26,10 +26,10 @@ function App() {
     {
       title: "GDC Dies",
       subtitle: "High Precision Tooling Solutions",
-      borderColor: "border-green-500",
-      bgColor: "bg-green-50",
-      hoverColor: "hover:border-green-600",
-      accentColor: "from-green-500 to-green-600",
+      borderColor: "border-brand/60",
+      bgColor: "bg-slate-50",
+      hoverColor: "hover:border-brand-light",
+      accentColor: "from-brand to-brand-light",
       images: [
         "/images/productgallary5.jpg",
         "/images/productgallary6.jpg",
@@ -42,10 +42,10 @@ function App() {
     {
       title: "Shell Core-box 24 X 36HPA",
       subtitle: "Advanced Core Shooting Technology",
-      borderColor: "border-blue-500",
-      bgColor: "bg-blue-50",
-      hoverColor: "hover:border-blue-600",
-      accentColor: "from-blue-500 to-blue-600",
+      borderColor: "border-brand/60",
+      bgColor: "bg-slate-50",
+      hoverColor: "hover:border-brand-light",
+      accentColor: "from-brand to-brand-light",
       images: [
         "/images/productgallary11.jpg",
         "/images/productgallary12.jpg"
@@ -54,10 +54,10 @@ function App() {
     {
       title: "Shell Core-box 24X36 HPA - shooted",
       subtitle: "High Performance Core Shooting",
-      borderColor: "border-violet-500",
-      bgColor: "bg-violet-50",
-      hoverColor: "hover:border-violet-600",
-      accentColor: "from-violet-500 to-violet-600",
+      borderColor: "border-brand/60",
+      bgColor: "bg-slate-50",
+      hoverColor: "hover:border-brand-light",
+      accentColor: "from-brand to-brand-light",
       images: [
         "/images/productgallary13.jpg",
         "/images/productgallary14.jpg",
@@ -67,10 +67,10 @@ function App() {
     {
       title: "Shell Core-box 24X24 HPA - shooted",
       subtitle: "Compact Core Shooting Solutions",
-      borderColor: "border-orange-500",
-      bgColor: "bg-orange-50",
-      hoverColor: "hover:border-orange-600",
-      accentColor: "from-orange-500 to-orange-600",
+      borderColor: "border-brand/60",
+      bgColor: "bg-slate-50",
+      hoverColor: "hover:border-brand-light",
+      accentColor: "from-brand to-brand-light",
       images: [
         "/images/productgallary16.jpg",
         "/images/productgallary17.jpg",
@@ -80,10 +80,10 @@ function App() {
     {
       title: "STCK MOULD SHELL CORE BOX",
       subtitle: "Specialized Stack Mould Solutions",
-      borderColor: "border-cyan-500",
-      bgColor: "bg-cyan-50",
-      hoverColor: "hover:border-cyan-600",
-      accentColor: "from-cyan-500 to-cyan-600",
+      borderColor: "border-brand/60",
+      bgColor: "bg-slate-50",
+      hoverColor: "hover:border-brand-light",
+      accentColor: "from-brand to-brand-light",
       images: [
         "/images/productgallary19.jpg",
         "/images/productgallary20.jpg",
@@ -93,10 +93,10 @@ function App() {
     {
       title: "ARPHA line, Green-sand Patterns with Gating",
       subtitle: "Advanced Green-sand Pattern Systems",
-      borderColor: "border-pink-500",
-      bgColor: "bg-pink-50",
-      hoverColor: "hover:border-pink-600",
-      accentColor: "from-pink-500 to-pink-600",
+      borderColor: "border-brand/60",
+      bgColor: "bg-slate-50",
+      hoverColor: "hover:border-brand-light",
+      accentColor: "from-brand to-brand-light",
       images: [
         "/images/productgallary22.jpg",
         "/images/productgallary23.jpg",
@@ -107,10 +107,10 @@ function App() {
     {
       title: "ARPHA line, Green-sand Patterns with Gating",
       subtitle: "Premium Gating System Solutions",
-      borderColor: "border-teal-500",
-      bgColor: "bg-teal-50",
-      hoverColor: "hover:border-teal-600",
-      accentColor: "from-teal-500 to-teal-600",
+      borderColor: "border-brand/60",
+      bgColor: "bg-slate-50",
+      hoverColor: "hover:border-brand-light",
+      accentColor: "from-brand to-brand-light",
       images: [
         "/images/productgallary26.jpg",
         "/images/productgallary27.jpg"
@@ -119,10 +119,10 @@ function App() {
     {
       title: "Hand mould dies",
       subtitle: "Manual Moulding Precision Tools",
-      borderColor: "border-amber-500",
-      bgColor: "bg-amber-50",
-      hoverColor: "hover:border-amber-600",
-      accentColor: "from-amber-500 to-amber-600",
+      borderColor: "border-slate-400",
+      bgColor: "bg-slate-50",
+      hoverColor: "hover:border-slate-500",
+      accentColor: "from-slate-400 to-slate-500",
       images: [
         "/images/productgallary29.jpg"
       ]
@@ -133,7 +133,7 @@ function App() {
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100 text-slate-900">
       <button
         onClick={handleBack}
-        className="fixed top-6 left-6 inline-flex items-center gap-2 px-5 py-3 border-2 border-emerald-500 text-emerald-700 bg-white/95 backdrop-blur-md rounded-xl shadow-lg hover:shadow-2xl hover:bg-emerald-50 hover:scale-105 transition-all duration-300 font-semibold z-50 group"
+        className="fixed top-6 left-6 inline-flex items-center gap-2 px-5 py-3 border-2 border-brand text-slate-700 bg-white/95 backdrop-blur-md rounded-xl shadow-lg hover:shadow-2xl hover:bg-slate-50 hover:scale-105 transition-all duration-300 font-semibold z-50 group"
         aria-label="Back to website"
       >
         <ArrowLeft className="w-5 h-5 group-hover:-translate-x-1 transition-transform duration-300" />
@@ -143,7 +143,7 @@ function App() {
       <div className="max-w-7xl mx-auto px-4 md:px-6 pt-20 pb-2">
         <div className="text-center mb-20">
           <div className="mb-2">
-            <h3 className="text-2xl md:text-3xl font-bold text-slate-800">
+            <h3 className="text-2xl md:text-3xl font-bold metal-text">
               Product Gallery
             </h3>
           </div>
@@ -156,7 +156,7 @@ function App() {
           {gallerySections.map((section, index) => (
             <div
               key={index}
-              className={`relative group bg-white rounded-2xl border-2 ${section.borderColor} ${section.hoverColor} shadow-xl hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 overflow-hidden`}
+              className={`relative group bg-white rounded-2xl border-2 ${section.borderColor} ${section.hoverColor} shadow-xl hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 overflow-hidden metal-sheen`}
               style={{ animationDelay: `${index * 50}ms` }}
             >
               <div className={`absolute top-0 left-0 right-0 h-1 bg-gradient-to-r ${section.accentColor}`}></div>
@@ -169,7 +169,7 @@ function App() {
               <div className="p-6">
                 <div className="text-center mb-6">
                  
-                  <h3 className="text-xl font-bold text-slate-800 mb-2 leading-tight group-hover:text-emerald-700 transition-colors duration-300">
+                  <h3 className="text-xl font-bold text-slate-800 mb-2 leading-tight group-hover:text-brand transition-colors duration-300">
                     {section.title}
                   </h3>
                   <p className="text-sm text-slate-600 font-medium">

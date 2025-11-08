@@ -89,8 +89,8 @@ export default function OurSolutions() {
   return (
     <div className="py-10 bg-white dark:bg-slate-900">
       <div className="max-w-7xl mx-auto px-4 md:px-8">
-        <h2 className="section-title">Our Solutions</h2>
-        <p className="text-lg text-gray-600 dark:text-slate-300 mt-3 mb-8 max-w-3xl">
+        <h5 className="section-title-sm">Our Solutions</h5>
+        <p className="text-lg text-slate-700 dark:text-slate-300 mt-3 mb-8 max-w-3xl">
           Precise Tools delivers comprehensive manufacturing solutions backed by decades of experience, 
           cutting-edge technology, and unwavering commitment to quality and customer satisfaction.
         </p>

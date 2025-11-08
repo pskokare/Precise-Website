@@ -51,7 +51,7 @@ export default function Clients(){
           className="absolute inset-0 w-full h-full object-cover scale-105"
           loading="lazy"
         />
-        <div className="absolute inset-0 backdrop-blur-sm bg-black/40 grid place-items-center">
+        <div className="absolute inset-0 bg-black/40 grid place-items-center">
           <h1 className="text-3xl md:text-4xl font-extrabold text-white tracking-wide">Our Clients</h1>
         </div>
       </div>

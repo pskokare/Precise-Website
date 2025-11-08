@@ -10,8 +10,8 @@ export default {
     extend: {
       colors: {
         brand: {
-          DEFAULT: '#2c5aa0',
-          light: '#4a90e2',
+          DEFAULT: '#8e9ba5',
+          light: '#c0c5cc',
         },
       },
       boxShadow: {

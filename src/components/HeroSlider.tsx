@@ -64,7 +64,7 @@ export default function HeroSlider() {
           <div className={`absolute inset-0 bg-gradient-to-br ${s.gradient} backdrop-blur-[1px]`} />
           
           {/* Animated Border Glow */}
-          <div className={`absolute inset-0 border-4 ${s.borderColor} opacity-30 group-hover:opacity-50 transition-all duration-500 rounded-lg`} />
+          <div className={`absolute inset-0 metallic-border opacity-30 group-hover:opacity-50 transition-all duration-500 rounded-lg`} />
           
           {/* Content Container */}
           <div className="relative z-10 max-w-7xl mx-auto px-4 md:px-8 h-full flex flex-col md:flex-row items-center justify-between gap-8">
@@ -103,8 +103,8 @@ export default function HeroSlider() {
             {/* Enhanced Image Container */}
             <div className="pt-8 md:pt-12 transform transition-transform duration-500 md:hover:scale-105">
               <div className="relative">
-                {/* Main Image Container with Colored Border */}
-                <div className={`relative bg-white/20 backdrop-blur-sm rounded-3xl p-4 md:p-6 border-4 ${s.borderColor} shadow-2xl md:hover:shadow-3xl transition-all duration-500 group/image`}>
+                {/* Main Image Container with Metallic Border */}
+                <div className={`relative bg-white/20 backdrop-blur-sm rounded-3xl p-4 md:p-6 metallic-border shadow-2xl md:hover:shadow-3xl transition-all duration-500 group/image`}>
                   
                   {/* Bigger Image */}
                   <img
