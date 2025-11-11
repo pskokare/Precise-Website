@@ -78,6 +78,26 @@ export default function Welcome() {
           </p>
         </div>
 
+        {/* Stats row */}
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
+          <div className="glass-effect rounded-2xl p-5 border border-white/30 text-center shadow-soft">
+            <div className="text-2xl font-extrabold text-slate-900">2012</div>
+            <div className="text-xs uppercase tracking-wide text-slate-500 mt-1">Established</div>
+          </div>
+          <div className="glass-effect rounded-2xl p-5 border border-white/30 text-center shadow-soft">
+            <div className="text-2xl font-extrabold text-slate-900">15+ </div>
+            <div className="text-xs uppercase tracking-wide text-slate-500 mt-1">Years Experience</div>
+          </div>
+          <div className="glass-effect rounded-2xl p-5 border border-white/30 text-center shadow-soft">
+            <div className="text-2xl font-extrabold text-slate-900">Satara</div>
+            <div className="text-xs uppercase tracking-wide text-slate-500 mt-1">Design Team</div>
+          </div>
+          <div className="glass-effect rounded-2xl p-5 border border-white/30 text-center shadow-soft">
+            <div className="text-2xl font-extrabold text-slate-900">UAE</div>
+            <div className="text-xs uppercase tracking-wide text-slate-500 mt-1">Export Projects</div>
+          </div>
+        </div>
+
         <div className="grid md:grid-cols-1 gap-16 items-center">
           {/* Text Content with Glass Effect - Full width */}
           <div className="relative max-w-6xl mx-auto w-full">
@@ -93,7 +113,7 @@ export default function Welcome() {
                 </div>
                 <div className="relative">
                   <h3 className="text-2xl md:text-3xl font-bold bg-gradient-to-r from-brand to-brand-light bg-clip-text text-transparent">
-                    Precise Tools expertise in foundry tooling.
+                    <span className="text-xl md:text-2xl font-bold text-black dark:text-black">Precise Tools expertise in foundry tooling.</span>
                   </h3>
                   {/* Cross Underlines for Subheading */}
                   <div className="relative mt-3">
@@ -106,7 +126,7 @@ export default function Welcome() {
               {/* Enhanced Text Content */}
               <div className="space-y-6 mb-8">
                 <p className="text-gray-700 dark:text-slate-300 text-lg leading-relaxed text-justify bg-white/50 dark:bg-slate-800/50 backdrop-blur-sm p-4 rounded-xl border border-gray-200 dark:border-slate-600 hover:border-brand/30 dark:hover:border-brand-light/40 transition-colors duration-300">
-                  <strong>Precise Tools</strong> is engaged in design, manufacturing and supplying a vast gamut of high quality tooling through CAD/CAM technology. Our manufacturing facility is fully equipped, capable of making most intricate and complex tooling suitable for Foundry Patterns, GDC/PDC dies, Press Tools, Plastic Moulds & Jigs-Fixtures equipment application.
+                Precise Tools is engaged in design, manufacturing and supplying a vast gamut of high quality tooling through CAD/CAM technology. Our manufacturing facility is fully equipped, capable of making most intricate and complex tooling suitable for Foundry Patterns, GDC/PDC dies, Press Tools, Plastic Moulds & Jigs-Fixtures equipment application.
                 </p>
                 
                 <p className="text-gray-700 dark:text-slate-300 text-lg leading-relaxed text-justify bg-white/50 dark:bg-slate-800/50 backdrop-blur-sm p-4 rounded-xl border border-gray-200 dark:border-slate-600 hover:border-brand/30 dark:hover:border-brand-light/40 transition-colors duration-300">

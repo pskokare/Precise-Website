@@ -18,7 +18,7 @@ export default function Team(){
 
       <div className="max-w-7xl mx-auto px-4 md:px-8 py-12 md:py-16">
         <div className="text-sm text-slate-500 dark:text-slate-400 mb-6">About Us &gt; Meet Our Team</div>
-        <h2 className="text-2xl md:text-3xl font-bold text-slate-900 dark:text-white mb-6">MEET OUR TEAM</h2>
+        {/* <h2 className="text-2xl md:text-3xl font-bold text-slate-900 dark:text-white mb-6">MEET OUR TEAM</h2> */}
         <h3 className="text-xl md:text-2xl font-semibold text-sky-600 mb-6">One Team - One Goal</h3>
         <p className="text-slate-700 dark:text-slate-300 leading-relaxed max-w-4xl">
           Precise has grown from an entrepreneurial stage in the 90’s to a steadfast organisation today owing to its foundational strength – a united team. Forged by the thinking of the leadership and team equally we have pursued our quest of equal opportunity in building this organisation. We believe each individual has unique skills and strategies which they can contribute to the team if provided with a supportive environment. This approach helps create a synergistic team that consciously takes effort to tackle any challenge Precise encounters.

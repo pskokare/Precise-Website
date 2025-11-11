@@ -1,8 +1,8 @@
 
-import React from 'react';
-import { ArrowLeft, Eye, Phone } from 'lucide-react';
+import React, { useEffect, useState } from 'react';
+import { ArrowLeft, Eye, Phone, X, ChevronLeft, ChevronRight } from 'lucide-react';
 
-function App() {
+export default function Gallery() {
   const handleBack = () => {
     try { window.close(); } catch (e) { /* ignore */ }
     window.location.hash = '';
@@ -129,6 +129,39 @@ function App() {
     }
   ];
 
+  const [isOpen, setIsOpen] = useState(false)
+  const [activeSection, setActiveSection] = useState<number>(0)
+  const [activeImage, setActiveImage] = useState<number>(0)
+
+  const openLightbox = (sectionIdx: number, imgIdx: number) => {
+    setActiveSection(sectionIdx)
+    setActiveImage(imgIdx)
+    setIsOpen(true)
+  }
+
+  const closeLightbox = () => setIsOpen(false)
+
+  const goPrev = () => {
+    const images = gallerySections[activeSection].images
+    setActiveImage((prev) => (prev - 1 + images.length) % images.length)
+  }
+
+  const goNext = () => {
+    const images = gallerySections[activeSection].images
+    setActiveImage((prev) => (prev + 1) % images.length)
+  }
+
+  useEffect(() => {
+    if (!isOpen) return
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') closeLightbox()
+      if (e.key === 'ArrowLeft') goPrev()
+      if (e.key === 'ArrowRight') goNext()
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [isOpen, activeSection])
+
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100 text-slate-900">
       <button
@@ -141,15 +174,24 @@ function App() {
       </button>
 
       <div className="max-w-7xl mx-auto px-4 md:px-6 pt-20 pb-2">
-        <div className="text-center mb-20">
-          <div className="mb-2">
-            <h3 className="text-2xl md:text-3xl font-bold metal-text">
-              Product Gallery
-            </h3>
+        <div className="relative mb-20 overflow-hidden rounded-2xl border border-slate-200 shadow-xl">
+          <img
+            src="/images/herosection1.jpg"
+            alt="Gallery header background"
+            className="absolute inset-0 w-full h-full object-cover"
+            loading="lazy"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/30 to-black/20" />
+          <div className="relative text-center px-6 py-16 md:py-24">
+            <div className="mb-2">
+              <h3 className="text-2xl md:text-3xl font-bold text-white">
+                Product Gallery
+              </h3>
+            </div>
+            <p className="text-base md:text-lg text-white/90 max-w-2xl mx-auto leading-relaxed">
+              Explore our premium collection of precision tooling, patterns, and manufacturing solutions
+            </p>
           </div>
-          <p className="text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
-            Explore our premium collection of precision tooling, patterns, and manufacturing solutions
-          </p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-8 mb-4">
@@ -166,8 +208,8 @@ function App() {
               <div className="absolute bottom-3 left-3 w-8 h-8 border-b-2 border-l-2 border-inherit rounded-bl-xl opacity-50"></div>
               <div className="absolute bottom-3 right-3 w-8 h-8 border-b-2 border-r-2 border-inherit rounded-br-xl opacity-50"></div>
 
-              <div className="p-6">
-                <div className="text-center mb-6">
+              <div className={`p-6`}>
+                <div className={`text-center mb-6`}>
                  
                   <h3 className="text-xl font-bold text-slate-800 mb-2 leading-tight group-hover:text-brand transition-colors duration-300">
                     {section.title}
@@ -179,11 +221,23 @@ function App() {
 
                 <div className="grid grid-cols-2 gap-2 mb-4">
                   {section.images.map((image, imgIndex) => (
-                    <div
+                    <button
                       key={imgIndex}
-                      className={`relative rounded-xl ${section.bgColor} p-1 group/image overflow-hidden`}
+                      type="button"
+                      onClick={() => openLightbox(index, imgIndex)}
+                      className={`relative rounded-xl ${section.bgColor} p-1 group/image overflow-hidden focus:outline-none focus:ring-2 focus:ring-brand/60 ${section.images.length % 2 !== 0 && imgIndex === section.images.length - 1 ? 'col-span-2' : ''}`}
+                      aria-label={`Open ${section.title} image ${imgIndex + 1}`}
                     >
-                      <div className="aspect-square rounded-lg overflow-hidden border border-slate-200 shadow-md">
+                      <div className={`rounded-lg overflow-hidden border border-slate-200 shadow-md ${
+                        (() => {
+                          const isOddLast = section.images.length % 2 !== 0 && imgIndex === section.images.length - 1
+                          const isSpecial = section.title.startsWith('ARPHA line') || section.title === 'Hand mould dies'
+                          if (isOddLast) {
+                            return 'aspect-[2/1]'
+                          }
+                          return isSpecial ? 'aspect-[4/3]' : 'aspect-square'
+                        })()
+                      }`}>
                         <img
                           src={image}
                           alt={`${section.title} - View ${imgIndex + 1}`}
@@ -197,11 +251,10 @@ function App() {
                           <Eye className="w-5 h-5 text-slate-800" />
                         </div>
                       </div>
-                    </div>
+                    </button>
                   ))}
                 </div>
 
-                
               </div>
 
               <div className={`absolute inset-0 bg-gradient-to-br ${section.accentColor} opacity-0 group-hover:opacity-5 transition-opacity duration-500 pointer-events-none`}></div>
@@ -209,10 +262,53 @@ function App() {
           ))}
         </div>
 
-    
+        {isOpen && (
+          <div
+            className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-4"
+            onClick={(e) => { if (e.currentTarget === e.target) closeLightbox() }}
+            role="dialog"
+            aria-modal="true"
+          >
+            <button
+              onClick={closeLightbox}
+              className="absolute top-6 right-6 p-2 rounded-lg bg-white/90 hover:bg-white shadow-lg border border-slate-200"
+              aria-label="Close"
+            >
+              <X className="w-5 h-5 text-slate-800" />
+            </button>
+
+            <button
+              onClick={(e) => { e.stopPropagation(); goPrev() }}
+              className="absolute left-4 md:left-8 p-3 rounded-full bg-white/90 hover:bg-white shadow-lg border border-slate-200"
+              aria-label="Previous image"
+            >
+              <ChevronLeft className="w-6 h-6 text-slate-800" />
+            </button>
+
+            <div className="w-full max-w-5xl">
+              <div className="relative aspect-[16/10] md:aspect-[16/9] rounded-2xl overflow-hidden metallic-border bg-white">
+                <img
+                  src={gallerySections[activeSection].images[activeImage]}
+                  alt={`Gallery image`}
+                  className="w-full h-full object-contain bg-black/5"
+                />
+              </div>
+              <div className="mt-3 text-center text-white/90 text-sm">
+                {gallerySections[activeSection].title}
+              </div>
+            </div>
+
+            <button
+              onClick={(e) => { e.stopPropagation(); goNext() }}
+              className="absolute right-4 md:right-8 p-3 rounded-full bg-white/90 hover:bg-white shadow-lg border border-slate-200"
+              aria-label="Next image"
+            >
+              <ChevronRight className="w-6 h-6 text-slate-800" />
+            </button>
+          </div>
+        )}
       </div>
     </div>
   );
 }
 
-export default App;

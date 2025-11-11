@@ -46,7 +46,7 @@ export default function Clients(){
       {/* Hero */}
       <div className="relative h-48 md:h-56 overflow-hidden rounded-b-2xl border-b border-slate-200 dark:border-slate-700">
         <img
-          src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?q=80&w=1600&auto=format&fit=crop"
+          src="/images/ourclient1.jpg"
           alt="Our Clients"
           className="absolute inset-0 w-full h-full object-cover scale-105"
           loading="lazy"
@@ -57,7 +57,7 @@ export default function Clients(){
       </div>
 
       <div className="max-w-7xl mx-auto px-4 md:px-8 py-12 md:py-16">
-        <div className="text-sm text-slate-500 dark:text-slate-400 mt-1">Home  Our Clients</div>
+        <div className="text-sm text-slate-500 dark:text-slate-400 mt-1">Home &gt; Our Clients</div>
 
         <div className="mt-10 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 md:gap-6">
           {clients.map((name) => (

@@ -53,7 +53,7 @@ const products = [
           'POWESHAPE & POWERMILL'
         ]
       },
-      proE: 'PRO-E WILD FIRE 2.0'
+      proE: 'PTC Pro/ENGINEER Wildfire 2.0'
     },
     skillSet: [
       { skill: 'Cad modeling', resources: 3 },
@@ -187,7 +187,7 @@ export default function ProductPortfolio() {
                     <div className="bg-gradient-to-r from-brand/10 to-brand-light/10 rounded-xl p-5 border border-brand/20">
                       <p className="text-center text-slate-800 dark:text-slate-300">
                         <strong>Contact us:</strong>{' '}
-                        <a href={`mailto:${product.contact}`} className="text-brand hover:text-brand-light transition-colors">
+                        <a href={`mailto:${product.contact}`} className="text-blue ">
                           {product.contact}
                         </a>
                       </p>
@@ -227,16 +227,27 @@ export default function ProductPortfolio() {
                             Other Software
                           </h5>
                           <div className="bg-gray-50 dark:bg-slate-700 rounded-lg p-4 border border-slate-200 dark:border-slate-600 h-full flex items-center justify-center">
-                            <div className="text-center">
-                              <span className="font-bold text-lg text-slate-800 dark:text-slate-300">
+                            <div className="text-center space-y-2">
+                              <span className="inline-block px-3 py-1 rounded-full bg-white dark:bg-slate-600 border border-slate-200 dark:border-slate-500 text-slate-800 dark:text-slate-200 text-sm font-semibold">
                                 {product.software.proE}
                               </span>
+                              <p className="text-xs text-slate-600 dark:text-slate-300">Legacy compatibility for customer-supplied CAD</p>
                             </div>
                           </div>
                         </div>
                       </div>
-                    </div>
 
+                      {/* Quick Capability Highlights */}
+                      <div className="grid md:grid-cols-4 gap-4">
+                        {product.skillSet.slice(0,4).map((s, i) => (
+                          <div key={i} className="glass-effect bg-white/70 dark:bg-slate-800/70 rounded-xl p-4 border border-white/30 shadow-soft text-center">
+                            <div className="text-sm text-slate-500 mb-1">{s.skill}</div>
+                            <div className="text-2xl font-extrabold text-slate-900">{s.resources}</div>
+                            <div className="text-xs uppercase tracking-wide text-slate-500 mt-1">Resources</div>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
                     {/* Skill Set Table */}
                     <div className="bg-white dark:bg-slate-800 rounded-xl p-6 shadow-lg border-2 border-slate-300 dark:border-slate-600">
                       <h4 className="font-bold text-xl metal-text-static-dark mb-6 text-center">
@@ -402,12 +413,12 @@ export default function ProductPortfolio() {
                   <div className="bg-white dark:bg-slate-800 rounded-xl p-5 shadow-lg">
                     <h4 className="font-semibold metal-text mb-4 text-lg">Key Features:</h4>
                     <ul className="space-y-2">
-                      {product.features.map((feature, i) => (
+                      {(product as any).features?.map((feature: string, i: number) => (
                         <li key={i} className="flex items-start gap-3">
                           <span className="text-brand-light mt-1">✓</span>
                           <span className="text-slate-800 dark:text-slate-300">{feature}</span>
                         </li>
-                      ))}
+                      )) || null}
                     </ul>
                   </div>
                 )}
@@ -445,13 +456,19 @@ export default function ProductPortfolio() {
                     ) : (
                       /* Standard image for other products */
                       <div className="relative bg-white dark:bg-slate-800 rounded-2xl overflow-hidden shadow-xl border border-slate-200 dark:border-slate-700">
-                        <img 
-                          src={product.image} 
-                          onError={(e)=>{ const anyProd: any = product; if(anyProd && anyProd.fallback) e.currentTarget.src = anyProd.fallback }}
-                          alt={product.title}
-                          className="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-500"
-                          loading="lazy"
-                        />
+                        {(() => {
+                          const anyProd: any = product;
+                          const imgSrc = anyProd.image || (anyProd.images && anyProd.images[0]) || anyProd.fallback;
+                          return (
+                            <img
+                              src={imgSrc}
+                              onError={(e)=>{ if(anyProd && anyProd.fallback) e.currentTarget.src = anyProd.fallback }}
+                              alt={product.title}
+                              className="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-500"
+                              loading="lazy"
+                            />
+                          )
+                        })()}
                         <div className="absolute inset-0 bg-gradient-to-t from-brand/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
                           <span className="text-white font-bold text-xl">{product.title}</span>
                         </div>

@@ -57,7 +57,7 @@ const solutions = [
     fallback: 'https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=600&q=80',
     description: 'Rigorous quality control and testing procedures to ensure every product meets or exceeds industry standards.',
     details: [
-      'ISO 9001:2008 certified processes',
+      'ISO 9001:2015 certified processes',
       'Dimensional inspection',
       'Material testing',
       'First article inspection (FAI)',
@@ -125,8 +125,8 @@ export default function OurSolutions() {
 
                 <div className="md:col-span-2 grid md:grid-cols-2 gap-5 p-6 md:p-8">
                   <div className="bg-white dark:bg-slate-800 rounded-xl p-5 shadow-md">
-                    <h4 className="font-semibold text-brand mb-4 flex items-center gap-2">
-                      <span className="text-brand-light">●</span>
+                    <h4 className="font-semibold text-black dark:text-black mb-4 flex items-center gap-2">
+                      <span className="text-green-500">●</span>
                       Services Offered
                     </h4>
                     <ul className="space-y-2">
@@ -140,8 +140,8 @@ export default function OurSolutions() {
                   </div>
 
                   <div className="bg-gradient-to-br from-brand/5 to-brand-light/5 dark:from-brand/10 dark:to-brand-light/10 rounded-xl p-5 border-2 border-brand/20">
-                    <h4 className="font-semibold text-brand mb-4 flex items-center gap-2">
-                      <span className="text-brand-light">★</span>
+                    <h4 className="font-semibold text-black dark:text-black mb-4 flex items-center gap-2">
+                      <span className="text-yellow-400">★</span>
                       Key Benefits
                     </h4>
                     <p className="text-gray-700 dark:text-slate-300 leading-relaxed">

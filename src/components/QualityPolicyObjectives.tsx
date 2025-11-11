@@ -14,7 +14,7 @@ export default function QualityPolicyObjectives(){
 
         {/* Main Header */}
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold metal-text-static-dark mb-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white mb-4">
             Quality Policy & Objectives
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-brand to-brand-light mx-auto rounded-full mb-6" />
@@ -25,9 +25,9 @@ export default function QualityPolicyObjectives(){
 
         {/* Quality Policy Section */}
         <div className="mb-16">
-          <h4 className="text-2xl md:text-3xl font-bold text-slate-400 dark:text-white mb-8 text-center">
+          {/* <h4 className="text-2xl md:text-3xl font-bold text-slate-400 dark:text-white mb-8 text-center">
             Our Quality Commitment
-          </h4>
+          </h4> */}
           
           <div className="bg-white/90 dark:bg-slate-800/90 backdrop-blur-sm rounded-2xl p-8 border border-slate-300 dark:border-slate-600 shadow-md">
             <p className="text-slate-800 dark:text-slate-300 leading-relaxed text-lg text-justify">

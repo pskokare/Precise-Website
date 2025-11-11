@@ -115,20 +115,14 @@ body {
 }
 
 .section-title { 
-  @apply text-4xl md:text-5xl font-bold mb-4 inline-block;
-  background: linear-gradient(180deg, var(--brand-light) 0%, var(--brand) 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  @apply text-2xl md:text-3xl font-bold mb-4 inline-block;
+  color: #000000;
 }
 
 /* Smaller section title variant */
 .section-title-sm {
-  @apply text-3xl md:text-4xl font-bold mb-4 inline-block;
-  background: linear-gradient(180deg, var(--brand-light) 0%, var(--brand) 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  @apply text-2xl md:text-3xl font-bold mb-4 inline-block;
+  color: #000000;
 }
 
 /* Hover underline for section titles */
@@ -174,50 +168,17 @@ body {
   100% { background-position: 200% 50%; }
 }
 .metal-text {
-  background-image: linear-gradient(110deg,
-    #f5f7f9 0%,
-    #cfd6dc 20%,
-    #9aa4ad 40%,
-    #e9edf0 60%,
-    #b8c0c7 80%,
-    #f5f7f9 100%
-  );
-  background-size: 200% auto;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  animation: metalShift 6s linear infinite;
+  color: #000000;
+  animation: none;
 }
 /* Static metallic text variant (no movement) */
 .metal-text-static {
-  background-image: linear-gradient(110deg,
-    #f5f7f9 0%,
-    #cfd6dc 20%,
-    #9aa4ad 40%,
-    #e9edf0 60%,
-    #b8c0c7 80%,
-    #f5f7f9 100%
-  );
-  background-size: 200% auto;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: #000000;
 }
 
 /* Darker static metallic text variant */
 .metal-text-static-dark {
-  background-image: linear-gradient(110deg,
-    #d6dbe0 0%,
-    #b2bac1 20%,
-    #8a949d 40%,
-    #c9cfd4 60%,
-    #78838c 80%,
-    #d6dbe0 100%
-  );
-  background-size: 200% auto;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: #000000;
 }
 @media (prefers-reduced-motion: reduce) {
   .metal-text { animation: none; }
