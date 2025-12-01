@@ -13,7 +13,7 @@ const highlights = [
 export default function Certification(){
   return (
     <div className="bg-white dark:bg-slate-900">
-      <div className="relative h-48 md:h-56 overflow-hidden rounded-b-2xl border-b border-slate-200 dark:border-slate-700">
+      <div className="relative h-48 md:h-80 overflow-hidden rounded-b-2xl border-b border-slate-200 dark:border-slate-700">
         <img
           src="/images/certificationpage.jpg"
           alt="Certification"

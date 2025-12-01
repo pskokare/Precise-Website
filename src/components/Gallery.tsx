@@ -12,6 +12,7 @@ export default function Gallery() {
     {
       title: "Shell Mould 2 Wheeler Cylinder Block",
       subtitle: "Precision Engineered Patterns",
+      overlayText: "The cylinder block is the basic framework of a car engine. It supports and holds all the other engine components.",
       borderColor: "border-brand/60",
       bgColor: "bg-slate-50",
       hoverColor: "hover:border-brand-light",
@@ -26,6 +27,7 @@ export default function Gallery() {
     {
       title: "GDC Dies",
       subtitle: "High Precision Tooling Solutions",
+      overlayText: "We are Manufacturer, Supplier, Designer, Exporter of GDC (Gravity Die Casting) Dies, Gravity Die Castings from Pune, Maharashtra, India. We provide the best quality of Gravity Die Casting Dies. This product is made with the help of latest machinery in accordance with set industrial standards. With our latest technological know-how and years of experience, we are the manufacturers of high quality gravity dies.",
       borderColor: "border-brand/60",
       bgColor: "bg-slate-50",
       hoverColor: "hover:border-brand-light",
@@ -42,6 +44,7 @@ export default function Gallery() {
     {
       title: "Shell Core-box 24 X 36HPA",
       subtitle: "Advanced Core Shooting Technology",
+      overlayText: "The Shell Core-box 24 X 36 HPA is works for large-scale casting operations, typically used to manufacture parts like engine blocks, turbine blades, and automotive components.",
       borderColor: "border-brand/60",
       bgColor: "bg-slate-50",
       hoverColor: "hover:border-brand-light",
@@ -54,6 +57,7 @@ export default function Gallery() {
     {
       title: "Shell Core-box 24X36 HPA - shooted",
       subtitle: "High Performance Core Shooting",
+      overlayText: "The Shell Core-box 24X36 HPA – Shooted refers to a shell molding machine that uses a high-pressure air shooting process to fill the core box with sand or resin-coated material. The “shooted” term indicates that the core has been formed by shooting the material into the core box under high pressure, ensuring dense, precise, and uniform cores for metal casting applications.",
       borderColor: "border-brand/60",
       bgColor: "bg-slate-50",
       hoverColor: "hover:border-brand-light",
@@ -67,6 +71,7 @@ export default function Gallery() {
     {
       title: "Shell Core-box 24X24 HPA - shooted",
       subtitle: "Compact Core Shooting Solutions",
+      overlayText: "The Shell Core-box 24X24 HPA – Shooted is a shell molding machine that forms cores by shooting resin-coated sand into a 24x24-inch core box using high-pressure air. This process ensures uniform compaction and high accuracy, producing strong and precise cores for use in metal casting applications.",
       borderColor: "border-brand/60",
       bgColor: "bg-slate-50",
       hoverColor: "hover:border-brand-light",
@@ -80,6 +85,7 @@ export default function Gallery() {
     {
       title: "STCK MOULD SHELL CORE BOX",
       subtitle: "Specialized Stack Mould Solutions",
+      overlayText: "The STCK Mould Shell Core Box is used in the shell molding process to produce sand cores or molds with high precision and smooth surfaces. It shapes resin-coated sand under heat to form durable shells used in metal casting, ensuring accuracy and consistency in the final cast components.",
       borderColor: "border-brand/60",
       bgColor: "bg-slate-50",
       hoverColor: "hover:border-brand-light",
@@ -93,6 +99,7 @@ export default function Gallery() {
     {
       title: "ARPHA line, Green-sand Patterns with Gating",
       subtitle: "Advanced Green-sand Pattern Systems",
+      overlayText: "The ARPHA Line, Green-sand Patterns with Gating is used in foundries for producing castings using the green-sand molding process. The patterns with gating are designed to shape the mold cavity and control the flow of molten metal, ensuring accurate, efficient, and high-quality castings with optimal metal distribution and minimal defects.",
       borderColor: "border-brand/60",
       bgColor: "bg-slate-50",
       hoverColor: "hover:border-brand-light",
@@ -107,6 +114,7 @@ export default function Gallery() {
     {
       title: "ARPHA line, Green-sand Patterns with Gating",
       subtitle: "Premium Gating System Solutions",
+      overlayText: "The ARPHA Line, Green-sand Patterns with Gating is used in the green-sand molding process to create molds for metal casting. The patterns with integrated gating systems control the flow of molten metal within the mold, ensuring precise shape formation, uniform filling, and high-quality castings.",
       borderColor: "border-brand/60",
       bgColor: "bg-slate-50",
       hoverColor: "hover:border-brand-light",
@@ -119,6 +127,7 @@ export default function Gallery() {
     {
       title: "Hand mould dies",
       subtitle: "Manual Moulding Precision Tools",
+      overlayText: "The Hand Mould Dies are used in manual sand molding processes to shape molds for metal casting. These dies allow skilled operators to form precise cavities and patterns by hand, making them ideal for low-volume production, prototype casting, and customized components requiring detailed workmanship.",
       borderColor: "border-slate-400",
       bgColor: "bg-slate-50",
       hoverColor: "hover:border-slate-500",
@@ -166,15 +175,14 @@ export default function Gallery() {
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100 text-slate-900">
       <button
         onClick={handleBack}
-        className="fixed top-6 left-6 inline-flex items-center gap-2 px-5 py-3 border-2 border-brand text-slate-700 bg-white/95 backdrop-blur-md rounded-xl shadow-lg hover:shadow-2xl hover:bg-slate-50 hover:scale-105 transition-all duration-300 font-semibold z-50 group"
-        aria-label="Back to website"
+        className="fixed top-6 left-6 inline-flex items-center justify-center p-3 border-2 border-brand text-slate-700 bg-white/95 backdrop-blur-md rounded-full shadow-lg hover:shadow-2xl hover:bg-slate-50 hover:scale-105 transition-all duration-300 z-50 group"
+        aria-label="Back"
       >
-        <ArrowLeft className="w-5 h-5 group-hover:-translate-x-1 transition-transform duration-300" />
-        Back to Site
+        <ArrowLeft className="w-6 h-6 group-hover:-translate-x-1 transition-transform duration-300" />
       </button>
 
-      <div className="max-w-7xl mx-auto px-4 md:px-6 pt-20 pb-2">
-        <div className="relative mb-20 overflow-hidden rounded-2xl border border-slate-200 shadow-xl">
+      <div className="max-w-7xl mx-auto px-4 md:px-6 pt-10 pb-2">
+        <div className="relative h-60 md:h-80 lg:h-96 mb-20 overflow-hidden rounded-2xl border border-slate-200 shadow-xl">
           <img
             src="/images/herosection1.jpg"
             alt="Gallery header background"
@@ -201,58 +209,67 @@ export default function Gallery() {
               className={`relative group bg-white rounded-2xl border-2 ${section.borderColor} ${section.hoverColor} shadow-xl hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 overflow-hidden metal-sheen`}
               style={{ animationDelay: `${index * 50}ms` }}
             >
-              <div className={`absolute top-0 left-0 right-0 h-1 bg-gradient-to-r ${section.accentColor}`}></div>
 
-              <div className="absolute top-3 left-3 w-8 h-8 border-t-2 border-l-2 border-inherit rounded-tl-xl opacity-50"></div>
-              <div className="absolute top-3 right-3 w-8 h-8 border-t-2 border-r-2 border-inherit rounded-tr-xl opacity-50"></div>
-              <div className="absolute bottom-3 left-3 w-8 h-8 border-b-2 border-l-2 border-inherit rounded-bl-xl opacity-50"></div>
-              <div className="absolute bottom-3 right-3 w-8 h-8 border-b-2 border-r-2 border-inherit rounded-br-xl opacity-50"></div>
-
-              <div className={`p-6`}>
-                <div className={`text-center mb-6`}>
+              <div className={`${index < 2 ? 'p-2' : 'p-4'}`}>
+                <div className={`text-center ${index === 0 ? 'mb-0' : index === 1 ? 'mb-0.5' : 'mb-4'}`}>
                  
-                  <h3 className="text-xl font-bold text-slate-800 mb-2 leading-tight group-hover:text-brand transition-colors duration-300">
+                  <h3 className={`text-xl font-bold text-slate-800 ${index === 0 ? 'mb-0.5' : index === 1 ? 'mb-1' : 'mb-2'} leading-tight group-hover:text-brand transition-colors duration-300`}>
                     {section.title}
                   </h3>
-                  <p className="text-sm text-slate-600 font-medium">
+                  <p className={`text-slate-600 font-medium ${index < 2 ? 'text-xs line-clamp-1' : 'text-sm'}`}>
                     {section.subtitle}
                   </p>
                 </div>
 
-                <div className="grid grid-cols-2 gap-2 mb-4">
-                  {section.images.map((image, imgIndex) => (
-                    <button
-                      key={imgIndex}
-                      type="button"
-                      onClick={() => openLightbox(index, imgIndex)}
-                      className={`relative rounded-xl ${section.bgColor} p-1 group/image overflow-hidden focus:outline-none focus:ring-2 focus:ring-brand/60 ${section.images.length % 2 !== 0 && imgIndex === section.images.length - 1 ? 'col-span-2' : ''}`}
-                      aria-label={`Open ${section.title} image ${imgIndex + 1}`}
-                    >
-                      <div className={`rounded-lg overflow-hidden border border-slate-200 shadow-md ${
-                        (() => {
-                          const isOddLast = section.images.length % 2 !== 0 && imgIndex === section.images.length - 1
-                          const isSpecial = section.title.startsWith('ARPHA line') || section.title === 'Hand mould dies'
-                          if (isOddLast) {
-                            return 'aspect-[2/1]'
-                          }
-                          return isSpecial ? 'aspect-[4/3]' : 'aspect-square'
-                        })()
-                      }`}>
-                        <img
-                          src={image}
-                          alt={`${section.title} - View ${imgIndex + 1}`}
-                          className="w-full h-full object-cover transform group-hover/image:scale-125 group-hover/image:rotate-2 transition-all duration-700 ease-out"
-                          loading="lazy"
-                        />
-                      </div>
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent opacity-0 group-hover/image:opacity-100 transition-opacity duration-300 rounded-lg pointer-events-none"></div>
-                      <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover/image:opacity-100 transition-opacity duration-300">
-                        <div className="bg-white/90 backdrop-blur-sm rounded-full p-3 transform scale-0 group-hover/image:scale-100 transition-transform duration-300">
-                          <Eye className="w-5 h-5 text-slate-800" />
+                <div className={`relative ${index === 0 ? 'mb-0.5' : index === 1 ? 'mb-1' : 'mb-3'}`}>
+                  <div className={`grid ${(index === 2 || index === 7) ? 'grid-cols-1' : 'grid-cols-2'} ${index === 0 ? 'gap-1' : index === 1 ? 'gap-1.5' : 'gap-2'}`}>
+                    {section.images.map((image, imgIndex) => (
+                      <button
+                        key={imgIndex}
+                        type="button"
+                        onClick={() => openLightbox(index, imgIndex)}
+                        className={`relative rounded-xl ${section.bgColor} ${index < 2 ? 'p-0' : 'p-1'} group/image overflow-hidden focus:outline-none focus:ring-2 focus:ring-brand/60 ${index > 2 && index !== 7 && section.images.length % 2 !== 0 && imgIndex === section.images.length - 1 ? 'col-span-2' : ''}`}
+                        aria-label={`Open ${section.title} image ${imgIndex + 1}`}
+                      >
+                        <div className={`rounded-lg overflow-hidden border border-slate-200 shadow-md ${
+                          (() => {
+                            if (index === 0) return 'aspect-[4/3]'
+                            if (index === 1) return 'aspect-[6/5]'
+                            if (index === 2) return 'aspect-[16/10]'
+                            if (index === 7) return 'aspect-[2/1]'
+                            if (index === 8) return 'aspect-[6/5]'
+                            const isOddLast = section.images.length % 2 !== 0 && imgIndex === section.images.length - 1
+                            const isSpecial = section.title.startsWith('ARPHA line') || section.title === 'Hand mould dies'
+                            if (isOddLast) return 'aspect-[2/1]'
+                            return isSpecial ? 'aspect-[4/3]' : 'aspect-square'
+                          })()
+                        }`}>
+                          <img
+                            src={image}
+                            alt={`${section.title} - View ${imgIndex + 1}`}
+                            className="w-full h-full object-cover transform group-hover/image:scale-125 group-hover/image:rotate-2 transition-all duration-700 ease-out"
+                            loading="lazy"
+                          />
                         </div>
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent opacity-0 group-hover/image:opacity-100 transition-opacity duration-300 rounded-lg pointer-events-none"></div>
+                        <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover/image:opacity-100 transition-opacity duration-300">
+                          <div className="bg-white/90 backdrop-blur-sm rounded-full p-3 transform scale-0 group-hover/image:scale-100 transition-transform duration-300">
+                            <Eye className="w-5 h-5 text-slate-800" />
+                          </div>
+                        </div>
+                      </button>
+                    ))}
+                  </div>
+                  {section.overlayText && (
+                    <div className="pointer-events-none absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transform -translate-y-full group-hover:translate-y-0 transition-all duration-300 ease-out flex items-center justify-center text-center px-6 md:px-8">
+                      <div className="max-w-md">
+                        <div className="w-10 h-1 bg-yellow-400 mb-3 mx-auto" />
+                        <p className="text-white/95 text-sm md:text-base leading-relaxed">
+                          {section.overlayText}
+                        </p>
                       </div>
-                    </button>
-                  ))}
+                    </div>
+                  )}
                 </div>
 
               </div>

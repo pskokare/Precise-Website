@@ -159,7 +159,16 @@ export default function ProductPortfolio() {
               <div className={`${['design and mfg capability', 'product design', 'conventional measuring instrument', 'foundry tool & developement'].includes(product.id) ? '' : (idx % 2 === 1 ? 'md:order-2' : '')}`}>
                 <div className="inline-flex items-center gap-3 mb-4">
                   <span className="text-5xl">{product.icon}</span>
-                  <h3 className="text-3xl font-bold metal-text-static-dark hover-underline">{product.title}</h3>
+                  <h3 className="text-3xl font-bold metal-text-static-dark hover-underline">
+                    {product.id === 'our-facilities' ? (
+                      <>
+                        <span className="text-red-600">Our </span>
+                        <span className="text-black">Facilities</span>
+                      </>
+                    ) : (
+                      product.title
+                    )}
+                  </h3>
                 </div>
                 <p className="text-lg text-slate-700 dark:text-slate-300 mb-4 leading-relaxed">
                   {product.description}

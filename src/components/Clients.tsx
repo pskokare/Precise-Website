@@ -16,6 +16,11 @@ const clients = [
   'IBCC INDUSTRIES (WI,USA/ AHEMADABAD)',
   'DUCAST FACTORY LLC , UAE (ABUDHABI/DUBAI)'
 ]
+const smallLogoNames = new Set<string>([
+  'JAMANA AUTO INDUSTRIES LTD, GWALHER.',
+  'VARUN CASTINGS PVT LTD RAJKOT',
+  'SOUTHERN INDIA STEELCAST PVT LTD. HOSUR (TN)'
+])
 
 const logoFiles = [
   'logo1.png',
@@ -44,7 +49,7 @@ export default function Clients(){
   return (
     <div className="bg-white dark:bg-slate-900">
       {/* Hero */}
-      <div className="relative h-48 md:h-56 overflow-hidden rounded-b-2xl border-b border-slate-200 dark:border-slate-700">
+      <div className="relative h-48 md:h-80 overflow-hidden rounded-b-2xl border-b border-slate-200 dark:border-slate-700">
         <img
           src="/images/ourclient1.jpg"
           alt="Our Clients"
@@ -66,7 +71,7 @@ export default function Clients(){
                 <img
                   src={logoMap[name] || 'https://dummyimage.com/300x180/ffffff/999999.png&text=Logo'}
                   alt={name}
-                  className="max-h-full max-w-full object-contain"
+                  className={`${smallLogoNames.has(name) ? 'max-h-20 md:max-h-24' : 'max-h-full'} max-w-full object-contain`}
                   loading="lazy"
                 />
               </div>

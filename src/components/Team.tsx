@@ -4,7 +4,7 @@ import { Shield, CheckCircle2, Zap, Users } from 'lucide-react'
 export default function Team(){
   return (
     <div className="bg-white dark:bg-slate-900">
-      <div className="relative h-48 md:h-56 overflow-hidden rounded-b-2xl border-b border-slate-200 dark:border-slate-700">
+      <div className="relative h-48 md:h-80 overflow-hidden rounded-b-2xl border-b border-slate-200 dark:border-slate-700">
         <img
           src="/images/team.jpg"
           alt="Meet Our Team"

@@ -39,6 +39,7 @@ export default function Footer(){
             <h3 className="text-slate-100 text-lg font-semibold mb-4">Contact</h3>
             <div className="space-y-3 text-slate-300">
               <p className="flex items-center gap-2"><span>📧</span><a href="mailto:precisetoolsdevp@gmail.com" className="hover:text-teal-400">precisetoolsdevp@gmail.com</a></p>
+              <p className="flex items-center gap-2"><span>📧</span><a href="mailto:precisetoolsdevp@gmail.com" className="hover:text-teal-400">+91-9579153784</a></p>
               <p className="flex items-start gap-2"><span>🏭</span><span><strong className="text-slate-100">WORKS:</strong><br/>S.No.20/2/1, Near MSEB Power House, Padali, Satarroad, Tal-Koregaon, Dist-Satara, 415010</span></p>
               <p className="flex items-start gap-2"><span>🏢</span><span><strong className="text-slate-100">REG.OFFICE:</strong><br/>S.No.4A/15B/4C, Vastuplaza, F B-304, Pirwadi, Satara-415002</span></p>
             </div>
