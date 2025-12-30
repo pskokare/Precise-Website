@@ -1,185 +1,47 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --brand: #6d7780; /* darker steel */
-  --brand-light: #a4abb2; /* darker brushed aluminum */
-  --glass-bg: rgba(255, 255, 255, 0.1);
-  --glass-border: rgba(255, 255, 255, 0.2);
-  --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
 }
 
-html, body, #root { 
-  height: 100%;
-  font-family: 'Poppins', sans-serif;
-}
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-modern-blue to-modern-accent bg-clip-text text-transparent;
+  }
+  
+  .btn-primary {
+    @apply bg-modern-blue hover:bg-modern-lightBlue text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:shadow-lg;
+  }
+  
+  .btn-secondary {
+    @apply bg-modern-accent hover:bg-cyan-600 text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:shadow-lg;
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-2xl hover:-translate-y-1;
+  }
+  
+  .underline-animation {
+    @apply relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-modern-blue after:transition-all after:duration-300 hover:after:w-full;
+  }
 
-body { 
-  @apply text-gray-800 antialiased bg-gradient-to-br from-gray-100 to-gray-200;
-}
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
 
-.glass-effect {
-  background: var(--glass-bg);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  border: 1px solid var(--glass-border);
-  box-shadow: var(--glass-shadow);
-}
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
 
-.bg-animation {
-  position: fixed; inset: 0; z-index: -1; opacity: .08;
-  background: linear-gradient(45deg, #d0d5da, #b5bcc4, #8f99a2, #e3e6ea);
-  background-size: 400% 400%;
-  animation: gradientShift 15s ease infinite;
-}
-
-@keyframes gradientShift {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
-}
-
-@keyframes fadeIn {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-.animate-fadeIn {
-  animation: fadeIn 0.3s ease-out;
-}
-
-/* Glowing image border effect */
-.image-glow {
-  position: relative;
-  border-radius: 1rem;
-  overflow: hidden;
-}
-
-.image-glow::before {
-  content: '';
-  position: absolute;
-  inset: -2px;
-  background: linear-gradient(45deg, #f5f6f7, #d9dde1, #b9c0c7, #eef1f3);
-  background-size: 400% 400%;
-  animation: gradientShift 15s ease infinite;
-  z-index: -1;
-}
-
-.image-glow:hover img {
-  transform: scale(1.05);
-}
-
-.image-glow img {
-  transition: transform 0.3s ease;
-}
-
-.particle { 
-  position: fixed; 
-  width: 4px; 
-  height: 4px; 
-  background: rgba(158, 167, 176, .35); 
-  border-radius: 9999px; 
-  pointer-events: none; 
-  z-index: -1; 
-}
-
-/* Subtle metallic sheen utility */
-.metal-sheen {
-  position: relative;
-}
-.metal-sheen::before {
-  content: "";
-  position: absolute;
-  inset: -2px;
-  border-radius: inherit;
-  background: linear-gradient(110deg, rgba(255,255,255,0.35) 0%, rgba(255,255,255,0.05) 25%, rgba(255,255,255,0.35) 50%, rgba(255,255,255,0.05) 75%, rgba(255,255,255,0.35) 100%);
-  background-size: 200% 100%;
-  z-index: 0;
-  opacity: 0.0;
-  transition: opacity .3s ease;
-  pointer-events: none;
-}
-.metal-sheen:hover::before { opacity: 0.25; }
-
-/* Ensure content stays above sheen */
-.metal-sheen > * { position: relative; z-index: 1; }
-
-/* Metallic dark shiny silver border utility */
-.metallic-border {
-  border: 4px solid transparent;
-  background:
-    linear-gradient(#ffffff, #ffffff) padding-box,
-    linear-gradient(135deg, #cfd3d6, #9aa2aa, #6d7780, #a4abb2, #d5d9dd) border-box;
-}
-
-.section-title { 
-  @apply text-2xl md:text-3xl font-bold mb-4 inline-block;
-  color: #000000;
-}
-
-/* Smaller section title variant */
-.section-title-sm {
-  @apply text-2xl md:text-3xl font-bold mb-4 inline-block;
-  color: #000000;
-}
-
-/* Hover underline for section titles */
-.section-title {
-  position: relative;
-}
-.section-title::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: -6px;
-  height: 3px;
-  width: 100%;
-  background: linear-gradient(90deg, var(--brand), var(--brand-light));
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform .25s ease;
-  border-radius: 9999px;
-}
-.section-title:hover::after {
-  transform: scaleX(1);
-}
-
-/* Reusable hover underline utility */
-.hover-underline { position: relative; display: inline-block; }
-.hover-underline::after {
-  content: "";
-  position: absolute;
-  left: 0; bottom: -4px; height: 2px; width: 100%;
-  background: linear-gradient(90deg, var(--brand), var(--brand-light));
-  transform: scaleX(0); transform-origin: left; transition: transform .25s ease;
-  border-radius: 9999px;
-}
-.hover-underline:hover::after { transform: scaleX(1); }
-
-/* Utility for card reveal */
-.reveal { opacity: 0; transform: translateY(40px); transition: all .6s; }
-.reveal.revealed { opacity: 1; transform: translateY(0); }
-
-/* Shiny metallic text utility */
-@keyframes metalShift {
-  0% { background-position: 0% 50%; }
-  100% { background-position: 200% 50%; }
-}
-.metal-text {
-  color: #000000;
-  animation: none;
-}
-/* Static metallic text variant (no movement) */
-.metal-text-static {
-  color: #000000;
-}
-
-/* Darker static metallic text variant */
-.metal-text-static-dark {
-  color: #000000;
-}
-@media (prefers-reduced-motion: reduce) {
-  .metal-text { animation: none; }
+  .rotate-y-180 {
+    transform: rotateY(180deg);
+  }
 }

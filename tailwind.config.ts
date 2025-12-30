@@ -9,9 +9,15 @@ export default {
   theme: {
     extend: {
       colors: {
-        brand: {
-          DEFAULT: '#8e9ba5',
-          light: '#c0c5cc',
+        modern: {
+          blue: '#003366',
+          lightBlue: '#0066CC',
+          silver: '#E5E7EB',
+          dark: '#FFFFFF',
+          accent: '#0080FF',
+          steel: '#4A5568',
+          platinum: '#F7FAFC',
+          copper: '#B87333',
         },
       },
       boxShadow: {
